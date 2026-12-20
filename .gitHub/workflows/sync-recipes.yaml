@@ -1,0 +1,50 @@
+name: Sync recipes to public repo
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '9-Recipes/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-recipes
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out vault
+        uses: actions/checkout@v4
+
+      - name: Prepare recipes tree
+        run: |
+          mkdir -p /tmp/recipes
+          rsync -a --exclude 'Recipe testing.md' 9-Recipes/ /tmp/recipes/
+          python3 .github/scripts/strip-private.py /tmp/recipes
+
+      - name: Push to jd-recipes
+        env:
+          TOKEN: ${{ secrets.RECIPES_SYNC_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::notice::RECIPES_SYNC_TOKEN secret not set yet; skipping sync."
+            exit 0
+          fi
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/josephdegraff/jd-recipes.git" /tmp/target
+          rsync -a --delete --exclude '.git' --exclude 'README.md' /tmp/recipes/ /tmp/target/
+          cp .github/recipes-readme.md /tmp/target/README.md
+          cd /tmp/target
+          git config user.name "Joe DeGraff"
+          git config user.email "57004381+josephdegraff@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No recipe changes to sync."
+          else
+            git commit -m "Sync recipes from vault (${GITHUB_SHA::7})"
+            git push origin main
+          fi
