@@ -19,21 +19,10 @@ tags:
   - one-pan
   - under-30
   - quick
-<<<<<<< HEAD
-  - untried
-description: One-pan smoked paprika chicken tenderloins seared and simmered with chickpeas, onion, and garlic, finished with lemon.
----
-
-
-=======
   - tried
 image: paprika-chicken-tenderloins-with-chickpeas.jpg
-last_used: 2026-12-05
 description: One-pan smoked paprika chicken tenderloins seared and simmered with chickpeas, onion, and garlic, finished with lemon.
 ---
-
-
->>>>>>> 1d9d2bc9784cda0f92901bca191f6f72e936c812
 
 > Tenderloins cook fast; pull them at 165°F so they stay juicy.
 
