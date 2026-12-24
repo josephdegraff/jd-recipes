@@ -43,15 +43,15 @@ Add @onion{1%large}(finely chopped, about 1 1/2 cups), @carrots{2%large}(peeled,
 
 Return the meat to the pot. Add @crushed Italian plum tomatoes{1%28-ounce can}, @dry red wine{1 1/2%cups}, @whole milk{1 1/2%cups}, @chicken or veal stock{2%cups}, and @bay leaves{2}. Bring to a simmer over high heat, then turn low, partially cover, and simmer until the liquid sits just below the meat, about 2 quarts of sauce — about ~{3%hours}, stirring now and then.
 
-Fish out the bay leaves. Stir in @fish sauce{1%tbsp} and @heavy cream{1/2%cup} and simmer until the fat emulsifies, about ~{5%minutes}. Season with @salt and @black pepper to taste. Let cool at room temperature for about ~{30%minutes}, then stir in @minced basil or parsley{1/2%cup}.
+Fish out the bay leaves. Stir in @fish sauce{1%tbsp} and @heavy cream{1/2%cup} and simmer until the fat emulsifies, about ~{5%minutes}. Season with @salt and @black pepper{} to taste. Let cool at room temperature for about ~{30%minutes}, then stir in @minced basil or parsley{1/2%cup}.
 
 == Ricotta Mixture ==
 
-Put @whole-milk ricotta{3%cups} in a food processor or stand mixer and process until smooth. Season with @salt and @black pepper to taste. Add @eggs{2%large} and @minced basil or parsley{1/4%cup} and mix until combined. Set aside at room temperature.
+Put @whole-milk ricotta{3%cups} in a food processor or stand mixer and process until smooth. Season with @salt and @black pepper{} to taste. Add @eggs{2%large} and @minced basil or parsley{1/4%cup} and mix until combined. Set aside at room temperature.
 
 == Besciamella ==
 
-Heat @butter{2%tbsp} in a #medium saucepan{} over medium-high heat until the foaming subsides, about ~{1%minute}. Add @flour{2%tbsp} and whisk until light blond and faintly nutty, about ~{1%minute}. Add @garlic{2%cloves}(finely minced) and stir, then whisk in @whole milk{2%cups} in a steady stream until fully combined. Bring to a simmer until thickened. Take off the heat and add @low-moisture whole milk mozzarella{1/2%lb}(grated) and @freshly grated nutmeg{1/4%tsp}, whisking until melted. Return to a simmer, whisking, then take off the heat and season with @salt and @black pepper to taste.
+Heat @butter{2%tbsp} in a #medium saucepan{} over medium-high heat until the foaming subsides, about ~{1%minute}. Add @flour{2%tbsp} and whisk until light blond and faintly nutty, about ~{1%minute}. Add @garlic{2%cloves}(finely minced) and stir, then whisk in @whole milk{2%cups} in a steady stream until fully combined. Bring to a simmer until thickened. Take off the heat and add @low-moisture whole milk mozzarella{1/2%lb}(grated) and @freshly grated nutmeg{1/4%tsp}, whisking until melted. Return to a simmer, whisking, then take off the heat and season with @salt and @black pepper{} to taste.
 
 Set the oven racks to the lower middle and lowest positions and preheat to 375 degrees F. If using @no-boil lasagna noodles{15%pieces}, lay them in a 13- by 9-inch baking dish, cover with hot tap water, and soak for about ~{10%minutes}, changing the water once. Drain in a single layer on clean kitchen towels and pat dry.
 

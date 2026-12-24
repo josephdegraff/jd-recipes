@@ -34,7 +34,7 @@ Add @garlic{4%cloves}(finely chopped or minced) and @oregano{1%tsp}(or Italian s
 
 Lower the heat to low. Add @tomato paste{1%6-ounce can} and @crushed red pepper flakes{1-2%tsp} and cook, stirring, about ~{4%minutes}, until the paste darkens to a rich brick red.
 
-Stir in @water{1%cup}, then @heavy cream{1/2%cup} and @basil pesto{1/2%cup}(jarred or homemade). Season with @sea salt to taste and @black pepper to taste (freshly ground).
+Stir in @water{1%cup}, then @heavy cream{1/2%cup} and @basil pesto{1/2%cup}(jarred or homemade). Season with @sea salt{} to taste and @black pepper{} to taste (freshly ground).
 
 Add @white beans{3%15-ounce cans}(such as butter, cannellini, or navy, drained) and 1/2 cup of the @cheddar cheese{1%cup}(shredded, divided), tossing until the cheese melts. Simmer, stirring occasionally, about ~{10%minutes}, until the beans are well coated and the flavors have melded.
 

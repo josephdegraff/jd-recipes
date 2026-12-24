@@ -36,6 +36,6 @@ Transfer with a slotted spoon to a paper-towel-lined plate to drain. Cool slight
 
 == Glaze ==
 
-Whisk @confectioners' sugar{1/2%cup}(or more as needed) and @ground cinnamon together in a mixing bowl. Add @sparkling apple cider{1%tbsp}(a teaspoon at a time, or as needed) to form a smooth glaze just runny enough to drizzle over the fritters.
+Whisk @confectioners' sugar{1/2%cup}(or more as needed) and @ground cinnamon{} together in a mixing bowl. Add @sparkling apple cider{1%tbsp}(a teaspoon at a time, or as needed) to form a smooth glaze just runny enough to drizzle over the fritters.
 
 

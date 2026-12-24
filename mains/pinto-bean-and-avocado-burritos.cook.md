@@ -45,6 +45,6 @@ Add the @cumin seeds{1%tsp}, @jalapeños{1 to 2}(seeded and finely chopped), @ch
 
 Now add the @plum tomatoes{2}(large, partially seeded and finely chopped) and cook, stirring often, for ~{10 to 15%minutes} until the sauce has thickened. Stir in the @fresh or frozen corn{1%cup} and cook for another ~{10%minutes}.
 
-Season with @sea salt{1 1/2%tsp}(or to taste) and freshly ground @black pepper to taste, and then stir in the @extra-old Cheddar cheese{1%cup}(fresh grated) and @sour cream{2%tbsp}.
+Season with @sea salt{1 1/2%tsp}(or to taste) and freshly ground @black pepper{} to taste, and then stir in the @extra-old Cheddar cheese{1%cup}(fresh grated) and @sour cream{2%tbsp}.
 
 Taste for seasoning and stir the mixture into the beans and avocado. Serve wrapped in warmed @flour or corn tortillas{8}(10-inch), with sour cream, hot sauce, chili powder, or cilantro as garnish, or serve as a dip with crunchy baked tortilla chips.

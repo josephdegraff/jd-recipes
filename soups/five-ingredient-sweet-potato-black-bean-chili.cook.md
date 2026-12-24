@@ -28,7 +28,7 @@ description: Savory, slightly smoky sweet potato and black bean chili made from 
 
 > This soup is at its best made the night before or left to rest a few hours so the flavors marry.
 
-Warm @olive oil{1%tbsp}(or coconut oil) in a #large pot{} over medium heat. Add @onion{1%medium}(diced) with a pinch of @salt and @black pepper and cook, stirring, until soft and translucent.
+Warm @olive oil{1%tbsp}(or coconut oil) in a #large pot{} over medium heat. Add @onion{1%medium}(diced) with a pinch of @salt and @black pepper{} and cook, stirring, until soft and translucent.
 
 Add @sweet potatoes{3%medium}(scrubbed and chopped into bite-size pieces, about 4 cups) and any spices you want: @chili powder{1%tbsp}?, @ground cumin{2%tsp}?, @ground cinnamon{1/2%tsp}?, @chipotle powder{1/2%tsp}?, and @hot sauce{1%tsp}?. Cook for ~{3%minutes}.
 

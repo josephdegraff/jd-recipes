@@ -32,7 +32,7 @@ description: "Adam Ragusea's dad's baked mac and cheese: shells cooked in a milk
 
 Preheat the oven to 350 degrees F and put a pot of water on to boil for the pasta.
 
-In another pot, warm @whole milk{1%quart} over medium heat. Tear @Kraft Deli Deluxe American cheese{1%lb} into the milk, add @butter{1/2 to 1%stick}, and grind in @black pepper to taste. Stir until everything is melted and combined, then take off the heat as soon as the cheese has melted.
+In another pot, warm @whole milk{1%quart} over medium heat. Tear @Kraft Deli Deluxe American cheese{1%lb} into the milk, add @butter{1/2 to 1%stick}, and grind in @black pepper{} to taste. Stir until everything is melted and combined, then take off the heat as soon as the cheese has melted.
 
 Salt the pasta water and par-boil @dried pasta shells{1%lb} for about ~{5%minutes}.
 

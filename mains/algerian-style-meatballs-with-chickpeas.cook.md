@@ -31,7 +31,7 @@ Cut the @yellow onion{1}(medium) into small dice, to yield about 1 cup.
 
 Heat 2 tablespoons of the @extra-virgin olive oil{3%tbsp} until shimmering in a large nonstick skillet over medium heat. Stir in the onion and cook until softened and lightly colored, about ~{10%minutes}.
 
-Meanwhile, mince the @garlic{6%cloves} and place half of it in a mixing bowl. Add the @ground turkey{1%lb}(preferably dark meat), @egg{1}(large), 1 teaspoon of the @ground cumin{2%tsp}, the @kosher salt{1/2%tsp}(plus more as needed), a generous pinch of @black pepper to taste, and the @ground turmeric{1%tsp}(optional). Dampen your hands with water, then use them to gently mix until just blended. Shape the mixture into 24 meatballs of equal size. They will be soft, so do not worry too much about perfectly round shapes.
+Meanwhile, mince the @garlic{6%cloves} and place half of it in a mixing bowl. Add the @ground turkey{1%lb}(preferably dark meat), @egg{1}(large), 1 teaspoon of the @ground cumin{2%tsp}, the @kosher salt{1/2%tsp}(plus more as needed), a generous pinch of @black pepper{} to taste, and the @ground turmeric{1%tsp}(optional). Dampen your hands with water, then use them to gently mix until just blended. Shape the mixture into 24 meatballs of equal size. They will be soft, so do not worry too much about perfectly round shapes.
 
 Using a slotted spoon, transfer the sauteed onion to a plate, leaving some oil in the pan. Increase the heat to medium-high, add half the meatballs, and cook until they have browned all over, about ~{5%minutes}. They will not be cooked through. Transfer to the plate with the onion and repeat with the remaining meatballs, you will not need to add more oil for the second batch, also transferring them to the plate.
 

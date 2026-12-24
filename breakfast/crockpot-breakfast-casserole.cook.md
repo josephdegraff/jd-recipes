@@ -28,7 +28,7 @@ description: Overnight slow-cooker breakfast casserole with eggs, hash browns, b
 
 Whisk @eggs{12} until well blended, then beat in @milk{1%cup}, @garlic powder{1/4%tsp}, @dry mustard{1/4%tsp}, @salt{1%tsp}, and @black pepper{1/2%tsp}. Set aside.
 
-Layer @hash brown potatoes{2%lb} in a #slow cooker{}, seasoning each potato layer with a small pinch of @salt and @black pepper, then sprinkle with a third of the @onions{1/2%cup}(diced), a third of the @bacon{1%lb}(cooked, drained, cut into pieces), and a third of the @cheddar cheese{3%cup}(shredded).
+Layer @hash brown potatoes{2%lb} in a #slow cooker{}, seasoning each potato layer with a small pinch of @salt and @black pepper{}, then sprinkle with a third of the @onions{1/2%cup}(diced), a third of the @bacon{1%lb}(cooked, drained, cut into pieces), and a third of the @cheddar cheese{3%cup}(shredded).
 
 Repeat the layering 2 more times for 3 layers total, ending with cheese.
 

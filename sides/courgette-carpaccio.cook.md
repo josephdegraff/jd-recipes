@@ -32,7 +32,7 @@ Use a vegetable peeler to shave long ribbons from @courgettes{2}(large), peeling
 
 About 10 to 15 minutes before serving, put the ribbons in a large bowl and season with @salt(a small pinch) and the juice of @lemon{1/2}. Toss gently by hand until every ribbon is coated, then leave to cure for ~{10%minutes}.
 
-Add @pine nuts{40%g}(toasted), @fresh thyme leaves{1%dessert spoon}, @black pepper(a few twists) and a drizzle of @olive oil{}. Mix gently by hand again.
+Add @pine nuts{40%g}(toasted), @fresh thyme leaves{1%dessert spoon}, @black pepper{}(a few twists) and a drizzle of @olive oil{}. Mix gently by hand again.
 
 Serve topped with shaved @Parmesan{}.
 

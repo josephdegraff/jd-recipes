@@ -26,7 +26,7 @@ description: Juicy, cheesy, and incredibly flavorful birria tacos, the closest t
 
 
 
-Cube the @sirloin or other roast or steak{1%lb}, then season it and the @beef shank{1.5%lb} with @salt to taste and @black pepper to taste. Set aside.
+Cube the @sirloin or other roast or steak{1%lb}, then season it and the @beef shank{1.5%lb} with @salt to taste and @black pepper{} to taste. Set aside.
 
 Bring a large pot of water to a boil and then remove from heat. Soak the @dried guajillo peppers{3} for ~{15%minutes}. Meanwhile, cube the sirloin as above.
 

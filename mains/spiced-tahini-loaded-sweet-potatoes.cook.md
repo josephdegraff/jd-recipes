@@ -24,7 +24,7 @@ description: Roasted sweet potatoes stuffed with mashed tahini flesh and topped 
 
 > Serve warm or at room temperature - you can slip the potatoes under the broiler for a few minutes to warm them before topping.
 
-Place a baking rack in the middle of the oven and preheat to 400°F. Line a large, rimmed baking sheet with parchment paper. Cut @sweet potatoes{2%medium}(scrubbed) in half lengthwise and place them on the sheet along with @chickpeas{1%can}(15-ounce, no-salt-added, drained and rinsed). Drizzle with @extra virgin olive oil{1 1/2%tbsp} and season with 1 teaspoon of the @kosher salt, tossing the chickpeas and rubbing the oil on the sweet potatoes for even coverage.
+Place a baking rack in the middle of the oven and preheat to 400°F. Line a large, rimmed baking sheet with parchment paper. Cut @sweet potatoes{2%medium}(scrubbed) in half lengthwise and place them on the sheet along with @chickpeas{1%can}(15-ounce, no-salt-added, drained and rinsed). Drizzle with @extra virgin olive oil{1 1/2%tbsp} and season with 1 teaspoon of the @kosher salt{}, tossing the chickpeas and rubbing the oil on the sweet potatoes for even coverage.
 
 Turn the potato halves cut side down and roast 25 to 30 minutes, until the potatoes are fork-tender and the chickpeas are a little crispy, stirring the chickpeas once halfway through.
 

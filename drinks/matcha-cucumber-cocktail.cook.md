@@ -33,6 +33,6 @@ Combine @sugar{1/2%cup} and @water{1/2%cup} in a saucepan and heat gently, stirr
 
 Put @matcha green tea{1 1/4%tsp} in a good-sized bowl and slowly add 2 tablespoons of the @water{2%cups}, a little at a time, mixing constantly to make a smooth paste. Then slowly mix in the rest of the water, followed by @gin{1/2%cup}, @lime juice{4%tbsp}, and @cucumber syrup{3%tbsp}.
 
-Place @cucumber slices and @mint leaves in each cocktail glass or jar and mash with a wooden spoon. Add @lime{1/2}(sliced) and @ice cubes, then top up with the matcha cocktail.
+Place @cucumber slices{} and @mint leaves{} in each cocktail glass or jar and mash with a wooden spoon. Add @lime{1/2}(sliced) and @ice cubes{}, then top up with the matcha cocktail.
 
 

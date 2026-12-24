@@ -26,7 +26,7 @@ Combine @garlic scapes{3/4%cup}(coarsely chopped), @pine nuts{1/4%cup}, @lemon j
 
 Add @Parmigiano-Reggiano cheese{1/4%cup}(grated) and process until incorporated, about 30 seconds. Add @basil leaves{1 1/2%oz} and pulse until finely minced, about ten 1-second pulses.
 
-Transfer the scape mixture to a medium bowl. While stirring continuously, slowly pour @extra-virgin olive oil{1/2%cup} into the mixture in a thin stream. Season with salt and @black pepper to taste.
+Transfer the scape mixture to a medium bowl. While stirring continuously, slowly pour @extra-virgin olive oil{1/2%cup} into the mixture in a thin stream. Season with salt and @black pepper{} to taste.
 
 Use right away, or transfer to a jar or container, cover with a thin layer of olive oil, and seal.
 

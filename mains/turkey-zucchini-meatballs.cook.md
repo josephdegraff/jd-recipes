@@ -24,7 +24,7 @@ description: Baked turkey meatballs with shredded zucchini, served with tomato s
 
 Preheat the oven to 350°F.
 
-Combine @ground turkey{1%lb}, @salt, @black pepper, @egg{1}, @zucchini{1%cup}(shredded, excess water squeezed out), @bread crumbs{1/3%cup}(add more if too moist), @Italian seasoning{1%tbsp}, @shredded Italian cheese{1/3%cup}(optional), and @fresh basil{}(optional) in a large mixing bowl. Mix with your hands until just combined.
+Combine @ground turkey{1%lb}, @salt, @black pepper{}, @egg{1}, @zucchini{1%cup}(shredded, excess water squeezed out), @bread crumbs{1/3%cup}(add more if too moist), @Italian seasoning{1%tbsp}, @shredded Italian cheese{1/3%cup}(optional), and @fresh basil{}(optional) in a large mixing bowl. Mix with your hands until just combined.
 
 Form the mixture into meatballs of your chosen size and place them on a baking sheet about 2 inches apart.
 

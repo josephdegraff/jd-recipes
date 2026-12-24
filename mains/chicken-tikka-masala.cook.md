@@ -37,6 +37,6 @@ Set the skillet with the chicken drippings over medium-high heat. Cook @onion{1}
 
 Pour in @crushed tomatoes{1%cup} and bring to a boil, scraping the browned bits off the bottom of the pan. Add @coconut milk{1%can}(13 oz) and @chicken broth{1/2%cup}(or as needed), bring to a simmer, then lower the heat to medium-low and cook, stirring now and then, until the flavors blend and the sauce thickens slightly, ~{15%minutes}.
 
-Stir the chicken and any juices back into the sauce with @fresh cilantro{2%tbsp}(chopped) and @red pepper flakes{1/2%tsp}. Bring to a simmer, reduce the heat to medium-low, and cook until the chicken is cooked through and tender, ~{15%minutes}. Season with @salt and @black pepper to taste.
+Stir the chicken and any juices back into the sauce with @fresh cilantro{2%tbsp}(chopped) and @red pepper flakes{1/2%tsp}. Bring to a simmer, reduce the heat to medium-low, and cook until the chicken is cooked through and tender, ~{15%minutes}. Season with @salt and @black pepper{} to taste.
 
 Serve over @steamed rice{4%cup}.

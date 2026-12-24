@@ -25,6 +25,6 @@ Preheat the oven to 350°F. Toast @nuts{1/2%cup}(such as peanuts, hazelnuts, or 
 
 Prepare a grill for medium-high heat. Grill @corn{6%ears}(in husk), turning occasionally, until the husks are charred in most spots, 16-20 minutes. Transfer to a platter and let sit until cool enough to handle. Shuck the corn and cut off the kernels - about 6 cups.
 
-Toss the nuts, corn, @serrano chile{1}(thinly sliced), @herb leaves{1%cup}(such as cilantro, basil, or mint, torn if large), @citrus juice{1/3%cup}(or vinegar), and @cheese{3%oz}(such as Cotija, Parmesan, or feta) in a large bowl. Drizzle over @grapeseed oil{1/3%cup}(or other neutral oil), season with @kosher salt to taste, and toss again.
+Toss the nuts, corn, @serrano chile{1}(thinly sliced), @herb leaves{1%cup}(such as cilantro, basil, or mint, torn if large), @citrus juice{1/3%cup}(or vinegar), and @cheese{3%oz}(such as Cotija, Parmesan, or feta) in a large bowl. Drizzle over @grapeseed oil{1/3%cup}(or other neutral oil), season with @kosher salt{} to taste, and toss again.
 
 

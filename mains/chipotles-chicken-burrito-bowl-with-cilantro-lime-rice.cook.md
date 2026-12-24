@@ -22,7 +22,7 @@ image: chipotles-chicken-burrito-bowl-with-cilantro-lime-rice.jpg
 description: Copycat Chipotle burrito bowl with marinated chicken, cilantro lime rice, and fresh tomato salsa.
 ---
 
-Combine @chicken breast{}(halved, boneless, skinless), @olive oil, @lime{1/2}(juiced), @tomato paste, and @taco seasoning in a medium bowl. Cover and allow to marinate in the fridge for anywhere from ~{15%minutes} to 24 hours.
+Combine @chicken breast{}(halved, boneless, skinless), @olive oil{}, @lime{1/2}(juiced), @tomato paste{}, and @taco seasoning{} in a medium bowl. Cover and allow to marinate in the fridge for anywhere from ~{15%minutes} to 24 hours.
 
 Cook the chicken in a hot skillet or on the grill until cooked through. Slice or dice into bite-size pieces.
 
@@ -34,7 +34,7 @@ Cook @long grain rice{2%cups}(preferably jasmine) in @water{3 1/2%cups} with @sa
 
 == Tomato Salsa ==
 
-Mix @plum tomatoes{2-3}(finely diced), @red onion{1/4%cup}(finely diced), @cilantro{2%tbsp}(finely minced), @lime juice{1%tbsp}, @salt, and @black pepper to taste.
+Mix @plum tomatoes{2-3}(finely diced), @red onion{1/4%cup}(finely diced), @cilantro{2%tbsp}(finely minced), @lime juice{1%tbsp}, @salt, and @black pepper{} to taste.
 
 == To Assemble ==
 

@@ -37,7 +37,7 @@ Add the @vegetable stock{6%cups}, @carrots{2}(medium, diced), @celery{1%stalk}(d
 
 Continue cooking until the soup reaches a simmer. Then reduce the heat to medium-low, cover, and cook for ~{20 to 30%minutes}, until the vegetables are tender.
 
-Stir in the @baby spinach or kale{2%handfuls} until combined. Then taste and season the soup with @kosher salt to taste and freshly cracked @black pepper to taste, as needed. Add more cumin and/or crushed red pepper flakes too, if you like.
+Stir in the @baby spinach or kale{2%handfuls} until combined. Then taste and season the soup with @kosher salt{} to taste and freshly cracked @black pepper{} to taste, as needed. Add more cumin and/or crushed red pepper flakes too, if you like.
 
 Serve warm, garnished with chopped fresh @cilantro or parsley{}(optional topping), if desired.
 

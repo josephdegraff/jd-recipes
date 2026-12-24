@@ -34,7 +34,7 @@ Heat 1 tablespoon of the @olive oil{2%tbsp}(divided) in a #skillet{} over medium
 
 Cut two slashes down to the bone on the skin side of each @bone-in skin-on chicken thigh{6}. Halve or quarter the @sweet peppers{1/2%lb}(assorted, seeded) and put them in a large mixing bowl.
 
-Add @red onion{1%small}(sliced), @yellow onion{1/2%medium}(sliced), @Yukon Gold potatoes{4%large}(quartered), and the chicken thighs to the bowl. Season with @kosher salt{2%tsp}, @black pepper (freshly ground, to taste), and @dried Italian herbs{2%tsp}. Drizzle with the remaining tablespoon of olive oil and toss by hand for 3 to 4 minutes, until everything is coated.
+Add @red onion{1%small}(sliced), @yellow onion{1/2%medium}(sliced), @Yukon Gold potatoes{4%large}(quartered), and the chicken thighs to the bowl. Season with @kosher salt{2%tsp}, @black pepper{} (freshly ground, to taste), and @dried Italian herbs{2%tsp}. Drizzle with the remaining tablespoon of olive oil and toss by hand for 3 to 4 minutes, until everything is coated.
 
 Transfer to a #large heavy-duty roasting pan{}, spacing the chicken evenly skin-side up and positioning the potatoes near the top. Roast in the preheated oven until the chicken is cooked through and everything is caramelized, about ~{1%hour}. An instant-read thermometer near the bone should read 165 degrees F.
 
