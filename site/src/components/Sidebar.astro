@@ -92,15 +92,22 @@ const tags = tagValues(recipes);
                 )}
                 <a class="post-box" style={`--tag:${COURSE_COLORS[r.course]}`} href={r.url}
                   aria-current={r.url === activeUrl ? 'page' : undefined}>
-                  <span class="t">{r.title}</span>
-                  {r.description && <span class="d">{r.description}</span>}
-                  <span class="m">
-                    <span>{[r.totalTime, r.difficulty, r.cuisine, r.protein, r.method].filter(Boolean).join(' · ')}</span>
-                    <span class="tg">{r.course}</span>
-                  </span>
-                  {r.tags.length > 0 && (
-                    <span class="card-tags">{r.tags.slice(0, 5).join(' · ')}</span>
+                  {r.imageUrl && (
+                    <span class="thumb">
+                      <img src={r.imageUrl} alt="" loading="lazy" decoding="async" width="104" height="78" />
+                    </span>
                   )}
+                  <span class="card-main">
+                    <span class="t">{r.title}</span>
+                    {r.description && <span class="d">{r.description}</span>}
+                    <span class="m">
+                      <span>{[r.totalTime, r.difficulty, r.cuisine, r.protein, r.method].filter(Boolean).join(' · ')}</span>
+                      <span class="tg">{r.course}</span>
+                    </span>
+                    {r.tags.length > 0 && (
+                      <span class="card-tags">{r.tags.slice(0, 5).join(' · ')}</span>
+                    )}
+                  </span>
                 </a>
               </li>
             ))}

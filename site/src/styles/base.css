@@ -156,7 +156,9 @@ button, input {
 
 /* ============ Shared Post State Box ============ */
 .post-box {
-  display: block;
+  display: flex;
+  gap: var(--sp-3);
+  align-items: flex-start;
   padding: var(--sp-3);
   background: var(--bg-raised);
   border: var(--bw) solid var(--tag);
@@ -173,6 +175,25 @@ button, input {
   padding: calc(var(--sp-3) - 1px);
   color: var(--fg);
   text-decoration: none;
+}
+
+.post-box .thumb {
+  flex: none;
+  width: 104px;
+  aspect-ratio: 4 / 3;
+  border: var(--bw) solid var(--tag);
+  background: var(--bg-canvas) var(--dot-grid);
+  overflow: hidden;
+}
+.post-box .thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.post-box .card-main {
+  flex: 1;
+  min-width: 0;
 }
 
 .post-box .t {
@@ -332,6 +353,9 @@ dialog::backdrop {
   }
   .divider {
     display: none;
+  }
+  .post-box .thumb {
+    width: 80px;
   }
   .reader-inner {
     padding: var(--sp-5) var(--sp-4);
