@@ -10,14 +10,20 @@ const metaBits = [
   r.totalTime && `total ${r.totalTime}`,
   r.difficulty,
 ].filter(Boolean);
+// Meta chips, deduped by value (protein and diet are often both "vegetarian")
+const chips = [
+  r.cuisine && { value: r.cuisine, color: 'var(--tag-02)' },
+  r.protein && { value: r.protein, color: 'var(--tag-25)' },
+  r.method && { value: r.method, color: 'var(--tag-04)' },
+  r.diet && { value: r.diet, color: 'var(--tag-01)' },
+].filter((c, i, all) =>
+  c && c.value.toLowerCase() !== r.course.toLowerCase() &&
+  all.findIndex((o) => o && o.value.toLowerCase() === c.value.toLowerCase()) === i);
 ---
 <article class="prose recipe" style={`--tag:${color}`}>
   <div class="meta">
     <a class="tag-box" style={`--tag:${color}`} href={`/?course=${r.course}`}>{r.course}</a>
-    {r.cuisine && <span class="tag-oval" style="--tag:var(--tag-02)">{r.cuisine}</span>}
-    {r.protein && <span class="tag-oval" style="--tag:var(--tag-25)">{r.protein}</span>}
-    {r.method && <span class="tag-oval" style="--tag:var(--tag-04)">{r.method}</span>}
-    {r.diet && <span class="tag-oval" style="--tag:var(--tag-01)">{r.diet}</span>}
+    {chips.map((c) => c && <span class="tag-oval" style={`--tag:${c.color}`}>{c.value}</span>)}
   </div>
 
   <h1>{r.title}</h1>
@@ -105,7 +111,7 @@ const metaBits = [
 </article>
 
 <style>
-  .recipe .lede { font-size: 1.125rem; }
+  .recipe .lede { font-size: 1rem; }
   .meta-line { font: var(--fs-sm)/1.4 var(--font-mono); color: var(--fg-muted); font-variant-numeric: tabular-nums; }
   .recipe-fig { margin: 0 0 var(--sp-5); border: var(--bw) solid var(--line); background: var(--bg-raised); }
   .recipe-fig img { display: block; width: 100%; height: auto; }
@@ -113,13 +119,13 @@ const metaBits = [
   .recipe-grid { display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: var(--sp-6); align-items: start; }
   .ingredients { padding: var(--sp-5) var(--sp-4) var(--sp-4); position: sticky; top: calc(var(--top-box-h) + var(--sp-5)); }
   .ing-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-  .ing-list label { display: flex; gap: 10px; align-items: baseline; cursor: pointer; font-family: var(--font-serif); font-size: 1.0625rem; line-height: 1.45; max-width: none; }
+  .ing-list label { display: flex; gap: 10px; align-items: baseline; cursor: pointer; font-family: var(--font-serif); font-size: 0.9375rem; line-height: 1.45; max-width: none; }
   .ing-list input[type="checkbox"] { accent-color: var(--c-purple); width: 16px; height: 16px; flex: none; transform: translateY(2px); }
   .ing-list input:checked + span { color: var(--fg-faint); text-decoration: line-through; }
-  .ing-list .note { color: var(--fg-muted); font-size: 0.9375rem; }
+  .ing-list .note { color: var(--fg-muted); font-size: 0.875rem; }
   .cookware { font: var(--fs-sm)/1.5 var(--font-mono); color: var(--fg-muted); margin: var(--sp-4) 0 0; border-top: var(--bw) solid var(--line-soft); padding-top: var(--sp-3); }
   .cw-label { color: var(--c-purple); }
-  .method h2 { margin-top: var(--sp-5); }
+  .method h2 { margin-top: var(--sp-5); font-size: var(--fs-h3); }
   .method h2:first-child { margin-top: 0; }
   .step { display: flex; gap: var(--sp-4); margin: 0 0 var(--sp-4); }
   .step-num {
@@ -128,7 +134,7 @@ const metaBits = [
     background: color-mix(in srgb, var(--tag) 15%, var(--bg-panel));
     font: 600 var(--fs-sm)/1 var(--font-mono); margin-top: 4px;
   }
-  .step p { margin: 0; font-size: 1.125rem; line-height: 1.65; }
+  .step p { margin: 0; font-size: 0.95rem; line-height: 1.6; }
   .ing-ref { color: var(--fg-strong); font-weight: 600; }
   .cw-ref { color: var(--fg-muted); }
   .timer-chip {
@@ -139,7 +145,7 @@ const metaBits = [
   .recipe-note {
     border-left: 3px solid var(--c-purple); background: var(--bg-raised);
     padding: var(--sp-3) var(--sp-4); margin: 0 0 var(--sp-4);
-    font-family: var(--font-serif); font-size: 1.0625rem; line-height: 1.6; max-width: 68ch;
+    font-family: var(--font-serif); font-size: 0.9375rem; line-height: 1.55; max-width: 68ch;
   }
   .recipe-foot { margin-top: var(--sp-7); border-top: var(--bw) solid var(--line); padding-top: var(--sp-4); }
   .recipe-foot .tags { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
