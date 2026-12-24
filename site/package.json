@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@cooklang/cooklang": "^0.24.1",
+    "@fontsource-variable/literata": "^5.3.1",
+    "@fontsource/iosevka": "^5.3.1",
+    "astro": "^7.5.3",
+    "yaml": "^2.9.1"
+  },
+  "name": "jd-recipes-site",
+  "private": true,
+  "scripts": {
+    "astro": "astro",
+    "build": "astro build",
+    "dev": "astro dev",
+    "preview": "astro preview"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

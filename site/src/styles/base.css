@@ -1,0 +1,332 @@
+/* recipes.jdegraff.com — Base Styles, Panels & Connectors (adapted from jdegraff.com) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  border-radius: var(--radius);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  background: var(--bg-canvas) var(--dot-grid);
+  background-attachment: fixed;
+  color: var(--fg);
+  font-family: var(--font-mono);
+  font-size: var(--fs-ui);
+  line-height: var(--lh-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--selection);
+  color: var(--fg-strong);
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline dotted var(--bw);
+  text-underline-offset: 3px;
+  transition: color var(--ease);
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration-style: solid;
+}
+
+:focus-visible {
+  outline: 2px dashed var(--focus);
+  outline-offset: 2px;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: var(--sp-2);
+  z-index: 99;
+  background: var(--bg-raised);
+  border: var(--bw) solid var(--line);
+  padding: var(--sp-1) var(--sp-2);
+  font: var(--fs-sm) var(--font-mono);
+  color: var(--fg-strong);
+}
+
+.skip:focus {
+  left: var(--sp-2);
+}
+
+/* ============ Diagram Panels & Corner Labels ============ */
+.panel {
+  position: relative;
+  background: var(--bg-panel);
+  border: var(--bw) solid var(--line);
+}
+
+.panel > .corner,
+.top-box > .corner {
+  position: absolute;
+  top: -0.7em;
+  left: 10px;
+  font: var(--fs-xs)/1.3 var(--font-mono);
+  color: var(--fg-faint);
+  background: var(--bg-canvas);
+  padding: 0 var(--sp-1);
+  pointer-events: none;
+}
+
+/* ============ Connector System (Local Edges) ============ */
+.edge {
+  position: relative;
+  flex: none;
+}
+
+.edge.v {
+  width: var(--edge-w);
+  background: var(--edge);
+  height: 28px;
+}
+
+.edge.v::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -1px;
+  transform: translateX(-50%);
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: var(--arrow) solid var(--edge);
+}
+
+.edge.h {
+  height: var(--edge-w);
+  background: var(--edge);
+  width: 24px;
+  align-self: center;
+}
+
+.edge.h::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -1px;
+  transform: translateY(-50%);
+  border-top: 4px solid transparent;
+  border-bottom: 4px solid transparent;
+  border-left: var(--arrow) solid var(--edge);
+}
+
+.edge.noarrow::after {
+  display: none;
+}
+
+.edge .lbl {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  font: var(--fs-xs)/1.3 var(--font-mono);
+  color: var(--fg-muted);
+  background: var(--lbl-bg, var(--bg-canvas));
+  padding: 0 var(--sp-1);
+}
+
+.edge.active {
+  --edge: var(--tag, var(--fg));
+}
+
+.edge.v.active {
+  width: var(--edge-active-w);
+  background: var(--edge);
+}
+
+.edge.h.active {
+  height: var(--edge-active-w);
+  background: var(--edge);
+}
+
+/* ============ Shared Post State Box ============ */
+.post-box {
+  display: block;
+  padding: var(--sp-3);
+  background: var(--bg-raised);
+  border: var(--bw) solid var(--tag);
+  text-decoration: none;
+  color: var(--fg);
+  transition: background-color var(--ease), border-color var(--ease);
+}
+
+.post-box:hover,
+.post-box:focus-visible,
+.post-box[aria-current="page"] {
+  background: color-mix(in srgb, var(--tag) 15%, var(--bg-raised));
+  border-width: var(--bw-strong);
+  padding: calc(var(--sp-3) - 1px);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.post-box .t {
+  display: block;
+  font: 500 var(--fs-ui)/var(--lh-tight) var(--font-mono);
+}
+
+.post-box .m {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  margin-top: var(--sp-2);
+  font: var(--fs-xs)/1 var(--font-mono);
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.post-box .m .tg {
+  color: var(--tag);
+}
+
+/* ============ Shared Buttons & Dialogs ============ */
+.txt-btn {
+  background: none;
+  border: var(--bw) solid transparent;
+  padding: 2px 6px;
+  cursor: pointer;
+  color: var(--fg-muted);
+  font: var(--fs-sm) var(--font-mono);
+  transition: color var(--ease), border-color var(--ease);
+}
+
+.txt-btn:hover {
+  color: var(--fg);
+  border-color: var(--line);
+}
+
+.btn {
+  background: var(--bg-raised);
+  border: var(--bw) solid var(--line);
+  padding: 5px 14px;
+  cursor: pointer;
+  font: var(--fs-ui) var(--font-mono);
+  color: var(--fg);
+  transition: color var(--ease), border-color var(--ease), background-color var(--ease);
+}
+
+.btn:hover {
+  border-color: var(--fg-muted);
+  color: var(--fg-strong);
+}
+
+.btn.primary {
+  border-color: var(--c-yellow);
+  color: var(--c-yellow);
+}
+
+dialog {
+  background: var(--bg-panel);
+  color: var(--fg);
+  border: var(--bw) solid var(--line);
+  padding: 0;
+}
+
+dialog::backdrop {
+  background: var(--bg-backdrop) var(--dot-grid);
+}
+
+/* ============ Shell Grid ============ */
+.shell {
+  max-width: 1400px;
+  margin-inline: auto;
+  padding: var(--corridor-h) var(--sp-5) var(--sp-7);
+  display: grid;
+  column-gap: var(--sp-7);
+  grid-template-columns: 288px minmax(0, 1fr);
+  align-items: start;
+}
+
+.reader {
+  min-height: 70vh;
+}
+
+.reader-inner {
+  position: relative;
+  width: 100%;
+  padding: var(--sp-6) var(--sp-6) var(--sp-7);
+}
+
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 5;
+  overflow: visible;
+}
+
+#overlay text {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+@media (max-width: 859px) {
+  .shell {
+    display: block;
+    padding: var(--sp-3) var(--sp-2) var(--sp-5);
+  }
+  .reader-inner {
+    padding: var(--sp-5) var(--sp-4);
+  }
+  #overlay {
+    display: none;
+  }
+}
+
+/* ============ Print Stylesheet ============ */
+@media print {
+  html {
+    color-scheme: light;
+  }
+  body {
+    background: var(--bg-canvas) !important;
+    color: var(--fg);
+  }
+  .top-bar,
+  .sidebar,
+  .no-print,
+  #overlay,
+  .rail,
+  .flow-foot,
+  .code .copy-wrap,
+  .h-anchor,
+  .skip {
+    display: none !important;
+  }
+  .shell,
+  .reader-inner {
+    display: block;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+  .panel {
+    border: 0;
+    background: var(--bg-panel);
+  }
+  .panel > .corner {
+    display: none;
+  }
+  a {
+    color: var(--fg);
+    text-decoration: underline;
+  }
+}

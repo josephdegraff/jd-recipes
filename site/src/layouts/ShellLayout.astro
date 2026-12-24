@@ -1,0 +1,61 @@
+---
+import '@fontsource/iosevka/400.css';
+import '@fontsource/iosevka/400-italic.css';
+import '@fontsource/iosevka/500.css';
+import '@fontsource/iosevka/600.css';
+import '@fontsource-variable/literata';
+import '@fontsource-variable/literata/wght-italic.css';
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/prose.css';
+
+import TopBar from '../components/TopBar.astro';
+import Sidebar from '../components/Sidebar.astro';
+import type { Recipe } from '../lib/recipes';
+
+interface Props {
+  title: string;
+  description?: string;
+  currentPath: string;
+  recipes: Recipe[];
+  activeUrl?: string;
+  jsonLd?: object;
+}
+const {
+  title,
+  description = 'Joe DeGraff’s recipe collection — Cooklang files, published as a website.',
+  currentPath, recipes, activeUrl, jsonLd,
+} = Astro.props;
+const canonical = new URL(currentPath, 'https://recipes.jdegraff.com').toString();
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="recipes.jdegraff.com RSS" href="/rss.xml" />
+    <meta property="og:site_name" content="recipes.jdegraff.com" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+  <body>
+    <a class="skip" href="#reader">skip to recipe</a>
+    <TopBar currentPath={currentPath} />
+    <div class="shell">
+      <Sidebar recipes={recipes} activeUrl={activeUrl} />
+      <main class="panel reader" id="reader" tabindex="-1">
+        <span class="corner">reader</span>
+        <div class="reader-inner">
+          <slot />
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

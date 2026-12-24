@@ -1,0 +1,14 @@
+---
+import ShellLayout from '../layouts/ShellLayout.astro';
+import { getRecipes } from '../lib/recipes';
+const recipes = getRecipes();
+---
+<ShellLayout title="not found — recipes.jdegraff.com" currentPath="/404/" recipes={recipes}>
+  <article class="prose">
+    <div class="meta"><span>404</span></div>
+    <h1>No recipe here</h1>
+    <hr class="rule" />
+    <p>That page doesn’t exist. Pick a recipe from the rail, or start from
+    <a href="/">the full collection</a>.</p>
+  </article>
+</ShellLayout>

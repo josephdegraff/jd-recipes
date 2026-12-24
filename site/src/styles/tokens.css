@@ -1,0 +1,124 @@
+/* recipes.jdegraff.com — Design Tokens (Gruvbox Dark + Line Diagram System, pinker variant)
+ * Same system as jdegraff.com; surfaces/borders/accents shifted toward rose per Joe, 2026-12-24.
+ * Single source of truth for colors, typography, spacing, and connector geometry.
+ * Authoritative spec: design/final/design-guide.md
+ */
+:root {
+  /* surfaces */
+  --bg-canvas:   #211c1f; /* page behind panels, carries dot grid */
+  --bg-panel:    #2b2428; /* reader + sidebar panels */
+  --bg-raised:   #372e33; /* post boxes, header boxes, inputs */
+  --bg-code:     #211c1f; /* code blocks */
+  --bg-backdrop: rgb(33 28 31 / 0.88);
+  --bg-lightbox: rgb(33 28 31 / 0.95);
+  --line:        #5c4a50; /* 1px panel / figure borders */
+  --line-soft:   #44383d; /* dot grid, dividers */
+  --line-strong: #8f7378; /* hover borders, connector edges */
+
+  /* text */
+  --fg:          #f0d9c9; /* body text ("warm tan") */
+  --fg-strong:   #fdf0da; /* headings, active title */
+  --fg-muted:    #bda09a; /* meta, captions, path in title */
+  --fg-faint:    #a58a86; /* placeholders, corner labels */
+
+  /* core gruvbox accents */
+  --c-red:    #fb5a6b;
+  --c-green:  #b8bb26;
+  --c-yellow: #fabd2f;
+  --c-blue:   #83a598;
+  --c-purple: #e598b0;
+  --c-aqua:   #8ec07c;
+  --c-orange: #fe8a4d;
+
+  /* semantic */
+  --link:       #eda4ba;
+  --link-hover: var(--fg-strong);
+  --focus:      var(--c-purple);
+  --selection:  #5c424c;
+
+  /* 30-slot Gruvbox-derived tag palette (all >= 4.6:1 contrast on #32302f) */
+  --tag-01: #c2c46a; /* green       — GIS */
+  --tag-02: #f7c873; /* yellow      — Project */
+  --tag-03: #fe9a5c; /* orange      — 3d_printing */
+  --tag-04: #a3c48f; /* aqua        — electronics */
+  --tag-05: #9db3ac; /* blue */
+  --tag-06: #eda4ba; /* purple */
+  --tag-07: #ff7d8a; /* red (lifted for 4.6:1 text contrast) */
+  --tag-08: #7facbf; /* steel */
+  --tag-09: #98a2ce; /* periwinkle */
+  --tag-10: #ba96c2; /* orchid */
+  --tag-11: #f8daa1; /* yellow-soft */
+  --tag-12: #acbdb6; /* blue-soft */
+  --tag-13: #d1d599; /* green-soft */
+  --tag-14: #d8b0ba; /* purple-soft */
+  --tag-15: #f4b48e; /* orange-soft */
+  --tag-16: #afc5ce; /* steel-soft */
+  --tag-17: #bcd5b3; /* aqua-soft */
+  --tag-18: #bac0d7; /* periwinkle-soft */
+  --tag-19: #f2a698; /* red-soft */
+  --tag-20: #ccbad0; /* orchid-soft */
+  --tag-21: #d88668; /* rust */
+  --tag-22: #71aaab; /* teal */
+  --tag-23: #b09f52; /* olive */
+  --tag-24: #a396c5; /* violet */
+  --tag-25: #f28ba0; /* rose */
+  --tag-26: #7cac8b; /* jade */
+  --tag-27: #cc904e; /* amber */
+  --tag-28: #87a1bd; /* slate */
+  --tag-29: #93a869; /* moss */
+  --tag-30: #d69ac0; /* plum */
+
+  /* typography: Ioskeley Mono everywhere except .prose body copy (Literata) */
+  --font-mono:  "Ioskeley Mono", "Iosevka", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-serif: "Literata Variable", "Literata", Georgia, serif;
+  --fs-xs:   0.75rem;   /* 12px */
+  --fs-sm:   0.8125rem; /* 13px */
+  --fs-ui:   0.875rem;  /* 14px */
+  --fs-base: 1rem;      /* 16px */
+  --fs-h3:   1.1875rem; /* 19px */
+  --fs-h2:   1.4375rem; /* 23px */
+  --fs-h1:   1.625rem;  /* 26px */
+  --fs-site: 1.375rem;  /* 22px */
+  --lh-prose: 1.7;
+  --lh-tight: 1.25;
+  --lh-ui:    1.4;
+
+  /* spacing & geometry */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --bw: 1px;
+  --bw-strong: 2px;
+  --radius: 0;
+  --top-box-h: 56px;
+  --corridor-h: 36px;
+  --dot-grid: radial-gradient(var(--line-soft) 1px, transparent 1px) 0 0 / 20px 20px;
+  --ease: 120ms ease-out;
+
+  /* connectors */
+  --edge:          var(--line-strong);
+  --edge-w:        1px;
+  --edge-active-w: 2px;
+  --arrow:         6px;
+  --flow-dash:     6 4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --ease: 0ms; }
+}
+
+@media print {
+  :root {
+    --bg-canvas:   #ffffff;
+    --bg-panel:    #ffffff;
+    --bg-raised:   #f7f5f0;
+    --bg-code:     #f7f5f0;
+    --fg:          #1d2021;
+    --fg-strong:   #000000;
+    --fg-muted:    #504945;
+    --fg-faint:    #7c6f64;
+    --line:        #a89984;
+    --line-soft:   #d5c4a1;
+    --line-strong: #8f7378;
+    --link:        #1d2021;
+  }
+}

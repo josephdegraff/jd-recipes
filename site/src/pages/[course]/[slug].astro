@@ -1,0 +1,49 @@
+---
+import ShellLayout from '../../layouts/ShellLayout.astro';
+import RecipeView from '../../components/RecipeView.astro';
+import { getRecipes, isoDuration, parseMinutes, type Recipe } from '../../lib/recipes';
+
+export function getStaticPaths() {
+  return getRecipes().map((recipe) => ({
+    params: { course: recipe.course, slug: recipe.slug },
+    props: { recipe },
+  }));
+}
+interface Props { recipe: Recipe }
+const { recipe: r } = Astro.props;
+const recipes = getRecipes();
+
+const steps = r.sections.flatMap((s) =>
+  s.blocks.filter((b) => b.kind === 'step').map((b: any) => b.plain));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Recipe',
+  name: r.title,
+  description: r.description || undefined,
+  author: r.sourceAuthor ? { '@type': 'Person', name: r.sourceAuthor } : undefined,
+  recipeCategory: r.course,
+  recipeCuisine: r.cuisine ?? undefined,
+  keywords: r.tags.join(', ') || undefined,
+  recipeYield: r.servings ? `${r.servings} servings` : undefined,
+  prepTime: isoDuration(parseMinutes(r.prepTime)),
+  cookTime: isoDuration(parseMinutes(r.cookTime)),
+  totalTime: isoDuration(r.totalMinutes),
+  recipeIngredient: r.ingredients.map((i) => i.display + (i.note ? ` (${i.note})` : '')),
+  recipeInstructions: steps.map((text, i) => ({
+    '@type': 'HowToStep', position: i + 1, text,
+  })),
+  image: r.imageUrl ? `https://recipes.jdegraff.com${r.imageUrl}` : undefined,
+  url: `https://recipes.jdegraff.com${r.url}`,
+  isBasedOn: r.source ?? undefined,
+};
+---
+<ShellLayout
+  title={`${r.title} — recipes.jdegraff.com`}
+  description={r.description || `${r.title} — a recipe from Joe DeGraff’s collection.`}
+  currentPath={r.url}
+  recipes={recipes}
+  activeUrl={r.url}
+  jsonLd={jsonLd}
+>
+  <RecipeView recipe={r} />
+</ShellLayout>

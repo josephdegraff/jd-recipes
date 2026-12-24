@@ -1,0 +1,33 @@
+---
+interface Props {
+  dir?: 'v' | 'h';
+  label?: string;
+  noArrow?: boolean;
+  active?: boolean;
+  id?: string;
+  labelId?: string;
+  class?: string;
+  style?: string;
+}
+
+const {
+  dir = 'v',
+  label,
+  noArrow = false,
+  active = false,
+  id,
+  labelId,
+  class: className = '',
+  style,
+} = Astro.props;
+
+const classes = ['edge', dir, noArrow && 'noarrow', active && 'active', className]
+  .filter(Boolean)
+  .join(' ');
+---
+
+<div id={id} class={classes} style={style} aria-hidden="true">
+  {label !== undefined && (
+    <span id={labelId} class="lbl">{label}</span>
+  )}
+</div>
