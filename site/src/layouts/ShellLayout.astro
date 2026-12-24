@@ -48,8 +48,12 @@ const canonical = new URL(currentPath, 'https://recipes.jdegraff.com').toString(
   <body>
     <a class="skip" href="#reader">skip to recipe</a>
     <TopBar currentPath={currentPath} />
-    <div class="shell">
+    <div class="shell" id="shell">
       <Sidebar recipes={recipes} activeUrl={activeUrl} />
+      <div class="divider" id="divider" role="separator" aria-orientation="vertical"
+        aria-label="resize recipe list" aria-valuemin="28" aria-valuemax="62"
+        aria-valuenow="46" aria-valuetext="recipe list 46% of width" tabindex="0"
+        title="drag to resize · double-click to reset"></div>
       <main class="panel reader" id="reader" tabindex="-1">
         <span class="corner">reader</span>
         <div class="reader-inner">
@@ -57,5 +61,55 @@ const canonical = new URL(currentPath, 'https://recipes.jdegraff.com').toString(
         </div>
       </main>
     </div>
+    <script>
+      // Draggable rail/reader divider. Width is a % of the shell, persisted
+      // in localStorage; keyboard arrows adjust, double-click resets.
+      const shell = document.getElementById('shell')!;
+      const divider = document.getElementById('divider')!;
+      const MIN = 28, MAX = 62, DEFAULT = 46, KEY = 'recipes-rail-pct';
+      const clamp = (v: number) => Math.min(MAX, Math.max(MIN, v));
+      function setRail(pct: number, save = true) {
+        const v = clamp(Math.round(pct * 10) / 10);
+        shell.style.setProperty('--rail-pct', `${v}%`);
+        divider.setAttribute('aria-valuenow', String(Math.round(v)));
+        divider.setAttribute('aria-valuetext', `recipe list ${Math.round(v)}% of width`);
+        if (save) { try { localStorage.setItem(KEY, String(v)); } catch { /* private mode */ } }
+        return v;
+      }
+      let railPct = DEFAULT;
+      try {
+        const saved = parseFloat(localStorage.getItem(KEY) ?? '');
+        if (Number.isFinite(saved)) railPct = saved;
+      } catch { /* private mode */ }
+      setRail(railPct, false);
+
+      divider.addEventListener('pointerdown', (e) => {
+        if (window.innerWidth < 860) return;
+        e.preventDefault();
+        divider.setPointerCapture(e.pointerId);
+        divider.classList.add('dragging');
+        const rect = shell.getBoundingClientRect();
+        const move = (ev: PointerEvent) => {
+          railPct = setRail(((ev.clientX - rect.left) / rect.width) * 100, false);
+        };
+        const up = () => {
+          divider.classList.remove('dragging');
+          divider.removeEventListener('pointermove', move);
+          divider.removeEventListener('pointerup', up);
+          divider.removeEventListener('pointercancel', up);
+          setRail(railPct);
+        };
+        divider.addEventListener('pointermove', move);
+        divider.addEventListener('pointerup', up);
+        divider.addEventListener('pointercancel', up);
+      });
+      divider.addEventListener('keydown', (e) => {
+        const step = e.shiftKey ? 5 : 2;
+        if (e.key === 'ArrowLeft') { railPct = setRail(railPct - step); e.preventDefault(); }
+        else if (e.key === 'ArrowRight') { railPct = setRail(railPct + step); e.preventDefault(); }
+        else if (e.key === 'Home') { railPct = setRail(DEFAULT); e.preventDefault(); }
+      });
+      divider.addEventListener('dblclick', () => { railPct = setRail(DEFAULT); });
+    </script>
   </body>
 </html>
