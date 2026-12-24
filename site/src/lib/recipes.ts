@@ -86,6 +86,12 @@ export function isoDuration(minutes: number | null): string | undefined {
   return `PT${h ? `${h}H` : ''}${m ? `${m}M` : h ? '' : '0M'}`;
 }
 
+export function formatMinutes(minutes: number | null): string | null {
+  if (minutes == null) return null;
+  const h = Math.floor(minutes / 60); const m = minutes % 60;
+  return h ? (m ? `${h}h${m}m` : `${h}h`) : `${m}m`;
+}
+
 function str(v: unknown): string | null {
   if (v == null) return null;
   const s = String(v).trim();
@@ -98,6 +104,7 @@ export function getRecipes(): Recipe[] {
   if (cache) return cache;
   const root = recipesRoot();
   const recipes: Recipe[] = [];
+  const seenUrls = new Set<string>();
 
   for (const course of COURSES) {
     const dir = path.join(root, course);
@@ -109,7 +116,7 @@ export function getRecipes(): Recipe[] {
       const slug = path.basename(rel, '.cook.md');
       const src = fs.readFileSync(abs, 'utf8');
 
-      const fmMatch = src.match(/^---\n([\s\S]*?)\n---\n?/);
+      const fmMatch = src.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
       let fm: Record<string, any> = {};
       if (fmMatch) {
         try {
@@ -151,11 +158,20 @@ export function getRecipes(): Recipe[] {
             if (it.type === 'timer') return { type: 'timer', text: flatTimers[it.index]?.displayText ?? '' };
             return { type: 'text', text: it.value ?? '' };
           });
+          const plainItems = (c.value.items ?? []).map((it: any) => {
+            if (it.type === 'ingredient') {
+              const ing = flatIng[it.index];
+              return ing ? [ing.displayText, ing.name].filter(Boolean).join(' ') : '';
+            }
+            if (it.type === 'cookware') return flatCook[it.index]?.name ?? '';
+            if (it.type === 'timer') return flatTimers[it.index]?.displayText ?? '';
+            return it.value ?? '';
+          });
           return {
             kind: 'step' as const,
             number: c.value.number ?? 0,
             items,
-            plain: items.map((i) => i.text).join('').replace(/\s+/g, ' ').trim(),
+            plain: plainItems.join('').replace(/\s+/g, ' ').trim(),
           };
         }),
       }));
@@ -164,13 +180,19 @@ export function getRecipes(): Recipe[] {
       let imagePath: string | null = null;
       let imageUrl: string | null = null;
       if (imageName) {
-        const candidate = path.join(path.dirname(abs), imageName);
+        const candidate = path.join(path.dirname(abs), path.basename(imageName));
         if (fs.existsSync(candidate)) {
           imagePath = candidate;
           imageUrl = `/recipe-images/${course}-${slug}${path.extname(imageName)}`;
         }
       }
 
+      const url = `/${course}/${slug}/`;
+      if (seenUrls.has(url)) {
+        console.warn(`[recipes] duplicate slug, skipping ${course}/${rel} (already have ${url})`);
+        continue;
+      }
+      seenUrls.add(url);
       const tags: string[] = Array.isArray(fm.tags) ? fm.tags.map(String) : [];
       const title = str(fm.title) ?? slug.replace(/-/g, ' ');
       const totalMinutes = parseMinutes(fm.time) ??
@@ -178,13 +200,13 @@ export function getRecipes(): Recipe[] {
 
       recipes.push({
         slug, course,
-        url: `/${course}/${slug}/`,
+        url,
         title,
         description: str(fm.description) ?? '',
         servings: str(fm.servings),
         prepTime: str(fm['prep time']),
         cookTime: str(fm['cook time']),
-        totalTime: str(fm.time),
+        totalTime: str(fm.time) ?? formatMinutes(totalMinutes),
         totalMinutes,
         cuisine: str(fm.cuisine),
         protein: str(fm.protein),
@@ -192,7 +214,7 @@ export function getRecipes(): Recipe[] {
         difficulty: str(fm.difficulty),
         diet: str(fm.diet),
         tags,
-        source: str(fm.source),
+        source: (() => { const s = str(fm.source); return s && /^https?:\/\//i.test(s) ? s : null; })(),
         sourceAuthor: str(fm.source_author),
         imageUrl, imagePath,
         ingredients,
@@ -201,7 +223,7 @@ export function getRecipes(): Recipe[] {
         sections,
         rawPath: `${course}/${rel.split(path.sep).join('/')}`,
         searchText: [
-          title, fm.description, course, fm.cuisine, fm.protein, fm.method,
+          title, fm.description, course, fm.cuisine, fm.protein, fm.method, fm.diet, fm.difficulty,
           ...tags, ...ingredients.map((i) => i.name),
         ].filter(Boolean).join(' ').toLowerCase(),
       });

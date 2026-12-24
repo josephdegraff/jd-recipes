@@ -28,7 +28,7 @@ const metaBits = [
   {r.imageUrl && (
     <figure class="recipe-fig">
       <img src={r.imageUrl} alt={r.title} loading="lazy" />
-      <figcaption>fig. 1 — {r.title}</figcaption>
+      <figcaption>{r.title}</figcaption>
     </figure>
   )}
 
@@ -86,10 +86,20 @@ const metaBits = [
       </p>
     )}
     <p class="source">
-      {r.sourceAuthor && <>source: {r.sourceAuthor}</>}
-      {r.source && <> · <a href={r.source} rel="noopener">original recipe</a></>}
-      {' · '}<a href={`https://github.com/josephdegraff/jd-recipes/blob/main/${r.rawPath}`}>raw .cook.md</a>
-      {' · '}<button class="txt-btn no-print" type="button" onclick="window.print()">print</button>
+      {[
+        r.sourceAuthor && `source: ${r.sourceAuthor}`,
+        r.source && 'original',
+        'raw',
+        'print',
+      ].filter(Boolean).map((part, i) => (
+        <>
+          {i > 0 && ' · '}
+          {part === 'original' ? <a href={r.source} rel="noopener">original recipe</a>
+            : part === 'raw' ? <a href={`https://github.com/josephdegraff/jd-recipes/blob/main/${r.rawPath.split('/').map(encodeURIComponent).join('/')}`}>raw .cook.md</a>
+            : part === 'print' ? <button class="txt-btn no-print" type="button" onclick="window.print()">print</button>
+            : part}
+        </>
+      ))}
     </p>
   </footer>
 </article>
@@ -144,5 +154,7 @@ const metaBits = [
     .step-num { border-color: #999; color: #000; background: none; }
     .timer-chip { border-color: #999; color: #000; background: none; }
     .recipe-note { background: none; border-left-color: #999; }
+    .tag-box, .tag-oval { color: #000; border-color: #999; background: none; }
+    .recipe-fig img { max-height: 320px; object-fit: cover; }
   }
 </style>

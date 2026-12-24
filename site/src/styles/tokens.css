@@ -19,7 +19,7 @@
   --fg:          #f0d9c9; /* body text ("warm tan") */
   --fg-strong:   #fdf0da; /* headings, active title */
   --fg-muted:    #bda09a; /* meta, captions, path in title */
-  --fg-faint:    #a58a86; /* placeholders, corner labels */
+  --fg-faint:    #ae938e; /* >=4.5:1 on raised (was #a58a86 = 4.11:1) */ /* placeholders, corner labels */
 
   /* core gruvbox accents */
   --c-red:    #fb5a6b;

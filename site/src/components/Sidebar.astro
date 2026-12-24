@@ -15,7 +15,7 @@ const methods = facetValues(recipes, 'method');
 const tags = tagValues(recipes);
 ---
 <aside class="sidebar" aria-label="filter and recipes">
-  <details class="side-details" id="side-details">
+  <details class="side-details" id="side-details" open>
     <summary>
       <span>filter ▾</span>
       <span id="count-m">{recipes.length} {recipes.length === 1 ? 'recipe' : 'recipes'}</span>
@@ -138,7 +138,9 @@ const tags = tagValues(recipes);
     s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] || c));
 
   const details = document.getElementById('side-details') as HTMLDetailsElement | null;
-  if (details && window.matchMedia('(min-width: 860px)').matches) details.open = true;
+  // Markup ships open so the rail is visible without JS on desktop;
+  // collapse it on mobile where it would bury the reader.
+  if (details && !window.matchMedia('(min-width: 860px)').matches) details.open = false;
 
   const q = document.getElementById('q') as HTMLInputElement;
   const selects = {
@@ -192,6 +194,10 @@ const tags = tagValues(recipes);
     const p = new URLSearchParams();
     if (q.value.trim()) p.set('q', q.value.trim());
     if (activeCourse) p.set('course', activeCourse);
+    if (selects.cuisine.value) p.set('cuisine', selects.cuisine.value);
+    if (selects.protein.value) p.set('protein', selects.protein.value);
+    if (selects.method.value) p.set('method', selects.method.value);
+    if (selects.time.value) p.set('time', selects.time.value);
     if (adv && adv.tags.length) {
       p.set('gate', adv.gate);
       p.set('gtags', adv.tags.join(','));
@@ -222,7 +228,7 @@ const tags = tagValues(recipes);
       ? `${adv!.gate} ${SYM[adv!.gate]}`
       : 'tag';
     selectedChips.innerHTML = adv!.tags
-      .map((t) => `<button class="chip selected-chip" type="button" style="--tag:var(--c-purple);border-radius:999px" data-remove-tag="${escHtml(t)}" aria-pressed="true" title="remove ${escHtml(t)}">${escHtml(t)} ✕</button>`)
+      .map((t) => `<button class="chip selected-chip" type="button" style="--tag:var(--c-purple);border-radius:999px" data-remove-tag="${escHtml(t)}" aria-label="remove tag ${escHtml(t)}" title="remove ${escHtml(t)}">${escHtml(t)} ✕</button>`)
       .join('');
   }
 
@@ -234,6 +240,7 @@ const tags = tagValues(recipes);
       if (ok) shown++;
     }
     empty.hidden = shown !== 0 || items.length === 0;
+    document.getElementById('post-list')?.classList.toggle('filtered', shown !== items.length);
     const label = `${shown} ${shown === 1 ? 'recipe' : 'recipes'}`;
     if (edgeLbl) edgeLbl.textContent = shown === items.length ? `all · ${shown}` : label;
     if (countM) countM.textContent = label;
@@ -324,10 +331,12 @@ const tags = tagValues(recipes);
     inputs.forEach((t, i) => {
       const y = 20 + 25 + i * 50 + (H - 40 - n * 50) / 2;
       const gyIn = n === 1 ? cy : gy + 14 + i * (52 / (n - 1));
-      s += `<path d="M150,${y}H220V${gyIn}H${inX}" fill="none" style="stroke:var(--line-strong)"/>`;
+      const rx = Math.max(65, t.length * 4 + 14);
+      const cx = Math.max(85, rx + 6);
+      s += `<path d="M${cx + rx},${y}H220V${gyIn}H${inX}" fill="none" style="stroke:var(--line-strong)"/>`;
       s += `<g class="inp" data-t="${escHtml(t)}">
-        <ellipse cx="85" cy="${y}" rx="65" ry="17" style="fill:var(--bg-panel);stroke:var(--c-purple)"/>
-        <text x="85" y="${y + 4}" text-anchor="middle" style="fill:var(--c-purple)">${escHtml(t)}</text>
+        <ellipse cx="${cx}" cy="${y}" rx="${rx}" ry="17" style="fill:var(--bg-panel);stroke:var(--c-purple)"/>
+        <text x="${cx}" y="${y + 4}" text-anchor="middle" style="fill:var(--c-purple)">${escHtml(t)}</text>
       </g>`;
     });
 
@@ -409,6 +418,10 @@ const tags = tagValues(recipes);
   // ?gate=XOR&gtags=quick,spicy) — tag/course links land here.
   const params = new URLSearchParams(location.search);
   if (params.get('q')) q.value = params.get('q')!;
+  for (const key of ['cuisine', 'protein', 'method', 'time'] as const) {
+    const v = params.get(key);
+    if (v && [...selects[key].options].some((o) => o.value === v)) selects[key].value = v;
+  }
   const pc = params.get('course');
   if (pc && courseBtns.some((b) => b.dataset.course === pc)) {
     activeCourse = pc;
@@ -427,6 +440,12 @@ const tags = tagValues(recipes);
   }
   if (params.toString()) apply();
   else renderSelected();
+  // Keep the open recipe visible in the rail without scrolling the page.
+  const activeCard = document.querySelector<HTMLElement>('.post-item:not([hidden]) .post-box[aria-current="page"]');
+  const scroller = document.getElementById('posts-scroll');
+  if (activeCard && scroller && window.matchMedia('(min-width: 860px)').matches) {
+    scroller.scrollTop = Math.max(0, activeCard.offsetTop - scroller.offsetTop - 80);
+  }
 </script>
 
 <style is:global>
@@ -440,7 +459,8 @@ const tags = tagValues(recipes);
     padding: 6px 8px; font-size: var(--fs-ui); font-family: var(--font-mono); color: var(--fg);
     transition: border-color var(--ease);
   }
-  .filter input:focus, .filter select:focus { border-color: var(--c-purple); outline: none; }
+  .filter input:focus, .filter select:focus { border-color: var(--c-purple); }
+  .filter input:focus-visible, .filter select:focus-visible { outline: 2px dashed var(--focus); outline-offset: 2px; }
   .filter input::placeholder { color: var(--fg-faint); }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip {
@@ -465,6 +485,7 @@ const tags = tagValues(recipes);
   .posts-scroll { padding: var(--sp-4) var(--sp-3) var(--sp-3); overflow-y: auto; min-height: 0; }
   .post-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
   .post-list .edge.v { margin-left: 16px; --lbl-bg: var(--bg-panel); }
+  .post-list.filtered .spine-edge { display: none; }
   .post-list .edge.v .lbl { left: calc(50% + 4px); transform: translate(0, -50%); padding-left: 8px; color: var(--fg-faint); }
   .empty { margin: 0; font: var(--fs-sm) var(--font-mono); color: var(--fg-muted); }
   @media (max-width: 859px) {

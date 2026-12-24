@@ -43,7 +43,7 @@ const canonical = new URL(currentPath, 'https://recipes.jdegraff.com').toString(
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
   </head>
   <body>
     <a class="skip" href="#reader">skip to recipe</a>
@@ -81,7 +81,7 @@ const canonical = new URL(currentPath, 'https://recipes.jdegraff.com').toString(
         const saved = parseFloat(localStorage.getItem(KEY) ?? '');
         if (Number.isFinite(saved)) railPct = saved;
       } catch { /* private mode */ }
-      setRail(railPct, false);
+      railPct = setRail(railPct, false);
 
       divider.addEventListener('pointerdown', (e) => {
         if (window.innerWidth < 860) return;
@@ -89,8 +89,11 @@ const canonical = new URL(currentPath, 'https://recipes.jdegraff.com').toString(
         divider.setPointerCapture(e.pointerId);
         divider.classList.add('dragging');
         const rect = shell.getBoundingClientRect();
+        const cs = getComputedStyle(shell);
+        const padL = parseFloat(cs.paddingLeft) || 0;
+        const contentW = rect.width - padL - (parseFloat(cs.paddingRight) || 0);
         const move = (ev: PointerEvent) => {
-          railPct = setRail(((ev.clientX - rect.left) / rect.width) * 100, false);
+          railPct = setRail(((ev.clientX - rect.left - padL) / contentW) * 100, false);
         };
         const up = () => {
           divider.classList.remove('dragging');

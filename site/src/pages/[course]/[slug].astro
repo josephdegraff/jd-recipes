@@ -24,7 +24,9 @@ const jsonLd = {
   recipeCategory: r.course,
   recipeCuisine: r.cuisine ?? undefined,
   keywords: r.tags.join(', ') || undefined,
-  recipeYield: r.servings ? `${r.servings} servings` : undefined,
+  recipeYield: r.servings
+    ? (/^[\d\s\-–/to.]+$/.test(r.servings) ? `${r.servings} servings` : r.servings)
+    : undefined,
   prepTime: isoDuration(parseMinutes(r.prepTime)),
   cookTime: isoDuration(parseMinutes(r.cookTime)),
   totalTime: isoDuration(r.totalMinutes),
