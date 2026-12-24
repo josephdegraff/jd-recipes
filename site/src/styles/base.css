@@ -330,6 +330,23 @@ dialog::backdrop {
   padding: var(--sp-6) var(--sp-6) var(--sp-7);
 }
 
+/* Desktop: reader sticks beside the rail like the sidebar does, scrolling
+   internally, so the right half never scrolls away to empty background.
+   The scrollport is .reader-inner, keeping the corner label on the panel. */
+@media (min-width: 860px) {
+  .reader {
+    position: sticky;
+    top: calc(var(--top-box-h) + var(--sp-5));
+    max-height: calc(100vh - var(--top-box-h) - var(--sp-6));
+    display: flex;
+    flex-direction: column;
+  }
+  .reader-inner {
+    overflow-y: auto;
+    min-height: 0;
+  }
+}
+
 #overlay {
   position: absolute;
   top: 0;
@@ -392,6 +409,14 @@ dialog::backdrop {
     max-width: none;
     padding: 0;
     margin: 0;
+  }
+  .reader {
+    position: static;
+    max-height: none;
+    display: block;
+  }
+  .reader-inner {
+    overflow: visible;
   }
   .panel {
     border: 0;

@@ -92,6 +92,35 @@ export function formatMinutes(minutes: number | null): string | null {
   return h ? (m ? `${h}h${m}m` : `${h}h`) : `${m}m`;
 }
 
+/* The parser lifts plain number+unit pairs out of step prose ("475°F",
+   "16 inch", "2 hours") into inlineQuantities, referenced from step items
+   as {type:'inlineQuantity', index}. They must be rendered back or the
+   numbers silently vanish from the method. */
+function formatInlineQuantity(q: any): string {
+  if (!q) return '';
+  const v = q.value;
+  let num: string;
+  if (v?.type === 'text') num = String(v.value ?? '');
+  else if (v?.value?.type === 'fraction') {
+    const f = v.value.value;
+    num = [f.whole || null, f.num ? `${f.num}/${f.den}` : null].filter(Boolean).join(' ') || '0';
+  } else num = String(v?.value?.value ?? '');
+  if (!num) return '';
+  const unit = q.unit ?? '';
+  if (!unit) return num;
+  // Degrees attach directly ("475°F"); other units take a space ("16 inch").
+  return unit.startsWith('°') ? `${num}${unit}` : `${num} ${unit}`;
+}
+
+/* getFlatTimers displayText is naive ("1 hours"); singularize for 1. */
+function formatTimer(t: any): string {
+  if (!t) return '';
+  const qty = t.quantity;
+  let unit = t.unit ?? '';
+  if (qty === 1 && unit.endsWith('s')) unit = unit.slice(0, -1);
+  return [qty, unit].filter((x) => x !== '' && x != null).join(' ') || (t.displayText ?? '');
+}
+
 function str(v: unknown): string | null {
   if (v == null) return null;
   const s = String(v).trim();
@@ -155,7 +184,8 @@ export function getRecipes(): Recipe[] {
           const items: StepItem[] = (c.value.items ?? []).map((it: any) => {
             if (it.type === 'ingredient') return { type: 'ingredient', text: flatIng[it.index]?.name ?? '' };
             if (it.type === 'cookware') return { type: 'cookware', text: flatCook[it.index]?.name ?? '' };
-            if (it.type === 'timer') return { type: 'timer', text: flatTimers[it.index]?.displayText ?? '' };
+            if (it.type === 'timer') return { type: 'timer', text: formatTimer(flatTimers[it.index]) };
+            if (it.type === 'inlineQuantity') return { type: 'text', text: formatInlineQuantity(parsed.inlineQuantities?.[it.index]) };
             return { type: 'text', text: it.value ?? '' };
           });
           const plainItems = (c.value.items ?? []).map((it: any) => {
@@ -164,7 +194,8 @@ export function getRecipes(): Recipe[] {
               return ing ? [ing.displayText, ing.name].filter(Boolean).join(' ') : '';
             }
             if (it.type === 'cookware') return flatCook[it.index]?.name ?? '';
-            if (it.type === 'timer') return flatTimers[it.index]?.displayText ?? '';
+            if (it.type === 'timer') return formatTimer(flatTimers[it.index]);
+            if (it.type === 'inlineQuantity') return formatInlineQuantity(parsed.inlineQuantities?.[it.index]);
             return it.value ?? '';
           });
           return {
@@ -219,7 +250,7 @@ export function getRecipes(): Recipe[] {
         imageUrl, imagePath,
         ingredients,
         cookware: flatCook.map((c: any) => c.name),
-        timers: flatTimers.map((t: any) => t.displayText).filter(Boolean),
+        timers: flatTimers.map((t: any) => formatTimer(t)).filter(Boolean),
         sections,
         rawPath: `${course}/${rel.split(path.sep).join('/')}`,
         searchText: [

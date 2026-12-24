@@ -54,7 +54,7 @@ const canonical = new URL(currentPath, 'https://recipes.jdegraff.com').toString(
         aria-label="resize recipe list" aria-valuemin="28" aria-valuemax="62"
         aria-valuenow="46" aria-valuetext="recipe list 46% of width" tabindex="0"
         title="drag to resize · double-click to reset"></div>
-      <main class="panel reader" id="reader" tabindex="-1">
+      <main class="panel reader" id="reader" tabindex="-1" aria-label="reader">
         <span class="corner">reader</span>
         <div class="reader-inner">
           <slot />

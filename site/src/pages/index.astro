@@ -13,27 +13,27 @@ const courses = courseCounts(recipes);
     <hr class="rule" />
     {recipes.length === 0 ? (
       <p>The collection hasn’t synced to this site yet. Once the vault sync runs,
-      every recipe in <a href="https://github.com/josephdegraff/jd-recipes">jd-recipes</a> will
+      every recipe in{' '}<a href="https://github.com/josephdegraff/jd-recipes">jd-recipes</a>{' '}will
       appear in the rail on the left, filterable by course, cuisine, protein, method, tag, and time.</p>
     ) : (
       <>
-        <p>My recipe collection, kept as plain-text
-        <a href="https://cooklang.org/">Cooklang</a> files in Obsidian and published
-        from <a href="https://github.com/josephdegraff/jd-recipes">GitHub</a>.
+        <p>My recipe collection, kept as plain-text{' '}
+        <a href="https://cooklang.org/">Cooklang</a>{' '}files in Obsidian and published
+        from{' '}<a href="https://github.com/josephdegraff/jd-recipes">GitHub</a>.
         Pick a recipe from the rail, or filter by course, cuisine, protein, method, tag, and time.
-        Every recipe links back to its source and its raw <code>.cook.md</code> file.</p>
+        Every recipe links back to its source and its raw{' '}<code>.cook.md</code>{' '}file.</p>
         <div class="course-flow">
           {courses.map(([course, n], i) => (
             <>
               {i > 0 && <Edge dir="v" class="course-edge" style={`--tag:${COURSE_COLORS[course]}`} />}
               <a class="post-box course-box" style={`--tag:${COURSE_COLORS[course]}`} href={`/?course=${course}`}>
                 <span class="t">{course}</span>
-                <span class="m"><span>{n} recipes</span><span class="tg">→ filter</span></span>
+                <span class="m"><span>{n} recipe{n === 1 ? '' : 's'}</span><span class="tg">→ filter</span></span>
               </a>
             </>
           ))}
         </div>
-        <p class="colophon">Same line-diagram system as <a href="https://jdegraff.com/">jdegraff.com</a>, slightly pinker.
+        <p class="colophon">Same line-diagram system as{' '}<a href="https://jdegraff.com/">jdegraff.com</a>, slightly pinker.
         Built with Astro; no tracking, no accounts, nothing between you and dinner.</p>
       </>
     )}

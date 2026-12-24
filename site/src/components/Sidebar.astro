@@ -27,7 +27,7 @@ const tags = tagValues(recipes);
         <div class="chips" id="course-chips" role="group" aria-label="course">
           {courses.map(([course, n]) => (
             <button class="chip" type="button" style={`--tag:${COURSE_COLORS[course]}`}
-              data-course={course} aria-pressed="false" title={`${n} recipes`}>{course}</button>
+              data-course={course} aria-pressed="false" title={`${n} recipe${n === 1 ? '' : 's'}`}>{course}</button>
           ))}
         </div>
         <div class="selects">
@@ -449,10 +449,18 @@ const tags = tagValues(recipes);
 </script>
 
 <style is:global>
-  .sidebar { position: sticky; top: calc(var(--top-box-h) + var(--sp-5)); display: flex; flex-direction: column; max-height: calc(100vh - var(--top-box-h) - var(--sp-6)); min-width: 0; }
-  .side-details { display: flex; flex-direction: column; min-height: 0; }
+  /* Fixed height + explicit flex chain so .posts-scroll is the one scroll
+     region. Without this, Chrome's ::details-content wrapper breaks the
+     height chain: the list renders at full content height, overflowing
+     the sticky sidebar, and the last cards sit below the fold with no
+     scroll range that can reach them. */
+  .sidebar { position: sticky; top: calc(var(--top-box-h) + var(--sp-5)); display: flex; flex-direction: column; height: calc(100vh - var(--top-box-h) - var(--sp-6)); min-width: 0; }
+  .side-details { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .side-details::details-content { display: flex; flex-direction: column; flex: 1; min-height: 0; }
   .side-details > summary { display: none; }
-  .side-body { display: flex; flex-direction: column; min-height: 0; }
+  .side-details:not([open]) .side-body { display: none; }
+  .side-body { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .filter { flex: none; }
   .filter { padding: var(--sp-4) var(--sp-3) var(--sp-3); display: grid; gap: var(--sp-3); font: var(--fs-ui)/var(--lh-ui) var(--font-mono); }
   .filter input[type="search"], .filter select {
     width: 100%; background: var(--bg-raised); border: var(--bw) solid var(--line);
@@ -481,15 +489,17 @@ const tags = tagValues(recipes);
   .txt-btn.adv { border-color: var(--line); color: var(--fg); margin-left: auto; }
   .txt-btn.adv.on { border-color: var(--c-purple); color: var(--c-purple); }
   .c1 { align-self: center; height: 44px; margin: 2px 0 4px; }
-  .posts { display: flex; flex-direction: column; min-height: 0; }
-  .posts-scroll { padding: var(--sp-4) var(--sp-3) var(--sp-3); overflow-y: auto; min-height: 0; }
+  .posts { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  .posts-scroll { padding: var(--sp-4) var(--sp-3) var(--sp-3); overflow-y: auto; flex: 1; min-height: 0; overscroll-behavior: contain; }
   .post-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
   .post-list .edge.v { margin-left: 16px; --lbl-bg: var(--bg-panel); }
   .post-list.filtered .spine-edge { display: none; }
   .post-list .edge.v .lbl { left: calc(50% + 4px); transform: translate(0, -50%); padding-left: 8px; color: var(--fg-faint); }
   .empty { margin: 0; font: var(--fs-sm) var(--font-mono); color: var(--fg-muted); }
   @media (max-width: 859px) {
-    .sidebar { position: static; max-height: none; margin-bottom: var(--sp-4); }
+    .sidebar { position: static; height: auto; margin-bottom: var(--sp-4); }
+    .side-details, .side-details::details-content, .side-body, .posts { flex: none; }
+    .posts-scroll { flex: none; }
     .side-details > summary {
       display: flex; justify-content: space-between; cursor: pointer; list-style: none;
       padding: 10px 12px; background: var(--bg-panel); border: var(--bw) solid var(--line);
