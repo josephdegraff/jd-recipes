@@ -476,6 +476,9 @@ const tags = tagValues(recipes);
     background: var(--bg-raised); border: var(--bw) solid var(--tag); cursor: pointer;
     font-size: var(--fs-sm); color: var(--fg); transition: background-color var(--ease);
   }
+  /* .chip's inline-flex would otherwise override the UA [hidden] rule,
+     breaking the advanced filter's tag search. */
+  .chip[hidden] { display: none; }
   .chip::before { content: ""; width: 8px; height: 8px; background: var(--tag); flex: none; }
   .chip[aria-pressed="true"] { background: color-mix(in srgb, var(--tag) 22%, var(--bg-raised)); outline: var(--bw) solid var(--tag); }
   .selected-tags { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
