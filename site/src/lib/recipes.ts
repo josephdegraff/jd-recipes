@@ -110,7 +110,17 @@ export function getRecipes(): Recipe[] {
       const src = fs.readFileSync(abs, 'utf8');
 
       const fmMatch = src.match(/^---\n([\s\S]*?)\n---\n?/);
-      const fm: Record<string, any> = fmMatch ? (parseYaml(fmMatch[1]) ?? {}) : {};
+      let fm: Record<string, any> = {};
+      if (fmMatch) {
+        try {
+          fm = parseYaml(fmMatch[1]) ?? {};
+        } catch (e) {
+          // One malformed recipe (e.g. a merge conflict in the vault) must
+          // not fail the whole site build; skip it and surface the warning.
+          console.warn(`[recipes] bad frontmatter, skipping ${course}/${rel}: ${(e as Error).message}`);
+          continue;
+        }
+      }
       const body = fmMatch ? src.slice(fmMatch[0].length) : src;
 
       let parsed: any;
