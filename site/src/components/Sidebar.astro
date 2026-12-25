@@ -557,7 +557,10 @@ const tags = tagValues(recipes);
     .side-details > summary::-webkit-details-marker { display: none; }
     .side-details > summary #count-m { color: var(--c-purple); text-decoration: underline dotted; text-underline-offset: 3px; }
     .side-body { padding-top: var(--sp-4); }
-    .posts-scroll { overflow: visible; max-height: 60vh; overflow-y: auto; }
+    /* No nested scroll region on mobile: the list expands to full height
+       and the page scrolls. A 60vh inner scroller hid all but ~10 cards
+       behind a scroll gesture users don't discover. */
+    .posts-scroll { overflow: visible; max-height: none; overscroll-behavior: auto; }
   }
   @media print { .sidebar { display: none !important; } }
 </style>
