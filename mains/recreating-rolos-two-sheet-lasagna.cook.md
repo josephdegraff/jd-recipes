@@ -1,7 +1,7 @@
 ---
 recipe: true
 title: Recreating Rolo's 2-Sheet Lasagna
-course: dinner
+course: mains
 cuisine: italian
 difficulty: hard
 protein: beef
@@ -14,7 +14,6 @@ tags:
   - bechamel
   - spinach-pasta
   - homemade-pasta
-  - project
 source: https://www.youtube.com/shorts/mO38aJyYdkE
 source_type: youtube
 image: recreating-rolos-two-sheet-lasagna.jpg

@@ -16,9 +16,9 @@ tags:
   - vegan
   - gluten-free
   - stovetop
-  - under-60
   - freezer-friendly
   - make-ahead
+  - healthy
 source: http://minimalistbaker.com/5-ingredient-sweet-potato-black-bean-chili/
 source_type: website
 source_author: Minimalist Baker

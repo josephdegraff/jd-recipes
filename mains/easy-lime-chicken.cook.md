@@ -16,6 +16,7 @@ tags:
   - marinade
   - weeknight
   - gluten-free
+  - healthy
 source: http://www.gimmesomeoven.com/easy-lime-chicken/
 source_type: website
 source_author: Ali Martin

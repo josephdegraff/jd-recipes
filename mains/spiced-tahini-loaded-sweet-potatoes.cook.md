@@ -16,6 +16,7 @@ tags:
   - chickpeas
   - tahini
   - vegan
+  - healthy
 source: https://www.washingtonpost.com/news/voraciously/wp/2020/01/12/load-up-sweet-potatoes-with-chickpeas-and-tahini-for-a-new-favorite-dinner/?itid=lk_inline_manual_22
 source_type: website
 source_author: Joe Yonan / The Washington Post

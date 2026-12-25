@@ -3,7 +3,7 @@ recipe: true
 title: Simple Russian Style Goulash
 cook time: 50m
 time: 50m
-course: dinner
+course: mains
 cuisine: russian
 difficulty: easy
 protein: beef

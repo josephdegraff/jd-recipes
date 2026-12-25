@@ -11,14 +11,14 @@ protein: vegetarian
 method: no-cook
 diet: vegetarian
 tags:
-  - side
+  - sides
   - italian
   - vegetarian
   - no-cook
-  - courgette
   - zucchini
   - quick
   - under-30
+  - healthy
 source: https://bengoshawk.com/courgette-carpaccio/
 source_type: website
 source_author: Ben Goshawk

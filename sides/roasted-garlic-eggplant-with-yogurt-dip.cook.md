@@ -17,6 +17,7 @@ tags:
   - yogurt-dip
   - oven
   - weeknight
+  - healthy
 source: https://www.youtube.com/shorts/nKVHjC5FyfM
 source_type: youtube
 source_author: The Modern Nonna

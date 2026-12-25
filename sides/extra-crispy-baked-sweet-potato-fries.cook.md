@@ -11,7 +11,6 @@ tags:
   - sweet-potato
   - fries
   - baked
-  - crispy
   - vegetarian
   - oven
 source: http://www.layersofhappiness.com/extra-crispy-baked-sweet-potato-fries/

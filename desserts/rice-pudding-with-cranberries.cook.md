@@ -14,7 +14,7 @@ diet: vegetarian
 tags:
   - desserts
   - rice-pudding
-  - cranberries
+  - cranberry
   - navajo
   - breakfast
 source: https://photos.app.goo.gl/LDgi6V5nK4kiP1aS9

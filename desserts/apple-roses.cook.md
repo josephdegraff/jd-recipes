@@ -5,14 +5,14 @@ servings: 6
 prep time: 20m
 cook time: 45m
 time: 1h5m
-course: dessert
+course: desserts
 cuisine: italian
 difficulty: medium
 protein: vegetarian
 method: baking
 diet: vegetarian
 tags:
-  - dessert
+  - desserts
   - italian
   - apple
   - puff-pastry

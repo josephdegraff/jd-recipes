@@ -5,14 +5,14 @@ servings: 8 to 10
 prep time: 10m
 cook time: 2h5m
 time: 2h15m
-course: snack
+course: snacks
 cuisine: middle-eastern
 difficulty: medium
 protein: vegetarian
 method: stovetop
 diet: vegan
 tags:
-  - snack
+  - snacks
   - hummus
   - chickpeas
   - tahini
@@ -20,6 +20,7 @@ tags:
   - middle-eastern
   - make-ahead
   - dip
+  - healthy
 source: https://www.seriouseats.com/israeli-style-extra-smooth-hummus-recipe
 source_type: website
 source_author: J. Kenji López-Alt

@@ -19,6 +19,7 @@ tags:
   - tortilla-soup
   - spicy
   - one-pot
+  - healthy
 source: https://taylorannspencer.substack.com/p/chickpea-tortilla-soup
 source_type: website
 source_author: Taylor Ann Spencer

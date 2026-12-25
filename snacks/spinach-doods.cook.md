@@ -13,7 +13,6 @@ diet: vegetarian
 tags:
   - snacks
   - spinach
-  - greens
   - baked
   - vegetarian
   - maine

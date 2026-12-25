@@ -14,7 +14,7 @@ tags:
   - vegetarian
   - dumplings
   - dump-and-bake
-  - one-dish
+  - one-pot
 source: https://www.youtube.com/watch?v=NOnALoxDdjk
 source_type: youtube
 source_author: Live Eat Learn

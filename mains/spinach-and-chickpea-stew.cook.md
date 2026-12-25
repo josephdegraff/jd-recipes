@@ -18,6 +18,7 @@ tags:
   - spinach
   - one-pot
   - crowd-pleaser
+  - healthy
 source: https://www.youtube.com/watch?v=1DWB1EOLw_s
 source_type: youtube
 source_author: J. Kenji López-Alt

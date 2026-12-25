@@ -2,7 +2,7 @@
 recipe: true
 title: Healthy and Delicious Veggie Rainbow Bowl
 servings: 4
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: chickpeas
@@ -18,6 +18,7 @@ tags:
   - feta
   - rainbow-bowl
   - microwave
+  - healthy
 source: https://www.youtube.com/watch?v=l7hTlHdCfQU
 source_type: youtube
 source_author: Emmy Wong (Emmerson Eats)

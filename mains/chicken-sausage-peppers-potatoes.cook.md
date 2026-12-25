@@ -5,7 +5,7 @@ servings: 6
 prep time: 30m
 cook time: 1h10m
 time: 1h45m
-course: dinner
+course: mains
 cuisine: italian
 difficulty: easy
 protein: chicken
@@ -15,7 +15,7 @@ tags:
   - italian
   - chicken
   - sausage
-  - potatoes
+  - potato
   - peppers
   - one-pan
   - roast

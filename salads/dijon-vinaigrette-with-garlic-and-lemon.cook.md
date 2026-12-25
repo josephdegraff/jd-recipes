@@ -1,13 +1,12 @@
 ---
 recipe: true
 title: Dijon Vinaigrette with Garlic and Lemon
-course: salad
+course: salads
 cuisine: canadian
 difficulty: easy
 diet: vegan
 tags:
   - salads
-  - dressing
   - vinaigrette
   - dijon
   - lemon

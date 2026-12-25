@@ -5,16 +5,15 @@ servings: 4
 prep time: 5m
 cook time: 5m
 time: 10m
-course: snack
+course: snacks
 cuisine: american
 difficulty: easy
 method: stovetop
 tags:
-  - snack
+  - snacks
   - popcorn
   - caesar
   - stovetop
-  - under-10
   - quick
 source: https://photos.app.goo.gl/LDgi6V5nK4kiP1aS9
 source_type: photo

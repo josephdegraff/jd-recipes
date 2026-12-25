@@ -18,6 +18,7 @@ tags:
   - vegan
   - vegetarian
   - miso
+  - healthy
 source: https://photos.app.goo.gl/LDgi6V5nK4kiP1aS9
 source_type: photo
 source_author: Kendra Vaculin

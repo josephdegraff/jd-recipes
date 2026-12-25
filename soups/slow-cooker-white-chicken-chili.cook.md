@@ -4,7 +4,7 @@ title: Slow Cooker White Chicken Chili
 servings: 6 to 8
 cook time: 6h
 time: 6h
-course: dinner
+course: soups
 cuisine: american
 difficulty: easy
 protein: chicken
@@ -14,9 +14,10 @@ tags:
   - american
   - chicken
   - slow-cooker
-  - soup
+  - soups
   - chili
   - beans
+  - healthy
 source: http://www.thekitchn.com/recipe-slow-cooker-white-chicken-chili-215412
 source_type: website
 source_author: Emma Christensen / The Kitchn

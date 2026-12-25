@@ -7,8 +7,8 @@ cuisine: american
 difficulty: easy
 method: no-cook
 tags:
-  - dessert
-  - salad
+  - desserts
+  - salads
   - pistachio
   - pineapple
   - retro

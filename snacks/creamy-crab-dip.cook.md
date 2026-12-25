@@ -7,13 +7,13 @@ time: 40m
 course: snacks
 cuisine: american
 difficulty: easy
-protein: seafood
+protein: fish
 method: no-cook
 tags:
   - snacks
   - crab-dip
   - appetizer
-  - budget-friendly
+  - budget
   - quick
   - cold-dip
   - party

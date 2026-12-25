@@ -3,7 +3,7 @@ recipe: true
 title: Gingery Cabbage Rolls with Pork and Rice
 servings: 6
 cook time: 45m
-course: dinner
+course: mains
 cuisine: american
 difficulty: medium
 protein: pork
@@ -14,7 +14,7 @@ tags:
   - pork
   - cabbage
   - ginger
-  - asian-inspired
+  - asian
   - comfort-food
   - make-ahead
 source: https://www.youtube.com/watch?v=phZmeYZ5D0g

@@ -2,11 +2,11 @@
 recipe: true
 title: Turkey Kebabs With Tahini Sauce
 time: 25m
-course: dinner
+course: mains
 cuisine: middle-eastern
 difficulty: easy
 protein: turkey
-method: grilling
+method: grill
 tags:
   - dinner
   - middle-eastern
@@ -14,9 +14,10 @@ tags:
   - kebab
   - kofta
   - tahini
-  - grilling
+  - grill
   - quick
   - untried
+  - healthy
 source: https://www.washingtonpost.com/news/voraciously/wp/2019/10/01/a-25-minute-turkey-kebab-recipe-that-delivers-big-flavors-on-busy-nights/
 source_type: website
 source_author: Bonnie S. Benwick

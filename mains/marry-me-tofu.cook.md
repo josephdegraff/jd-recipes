@@ -2,7 +2,7 @@
 recipe: true
 title: Marry Me Tofu
 servings: 6
-course: dinner
+course: mains
 cuisine: italian
 difficulty: medium
 protein: tofu

@@ -14,7 +14,7 @@ diet: vegetarian
 tags:
   - mains
   - ravioli
-  - mushroom
+  - mushrooms
   - skillet
   - vegetarian
 source: https://photos.app.goo.gl/LDgi6V5nK4kiP1aS9

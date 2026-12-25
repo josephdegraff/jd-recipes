@@ -5,7 +5,7 @@ servings: 2 to 4
 prep time: 30m
 cook time: 4h
 time: 4h30m
-course: dinner
+course: mains
 cuisine: american
 difficulty: medium
 protein: pork
@@ -17,7 +17,6 @@ tags:
   - ribs
   - smoker
   - barbecue
-  - weber-smokey-mountain
   - competition-style
 source: https://tuffystone.com/blogs/recipes/competition-ribs
 source_type: website

@@ -1,7 +1,7 @@
 ---
 recipe: true
 title: Slow Cooked Lentil Soup
-course: dinner
+course: soups
 cuisine: american
 difficulty: easy
 protein: vegetarian
@@ -12,9 +12,10 @@ tags:
   - american
   - vegetarian
   - slow-cooker
-  - soup
+  - soups
   - lentils
   - kale
+  - healthy
 source: http://abcnews.go.com/GMA/recipe?id=7213095
 source_type: website
 source_author: Mary Sperling

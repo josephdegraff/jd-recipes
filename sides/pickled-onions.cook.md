@@ -8,7 +8,7 @@ method: stovetop
 diet: vegan
 tags:
   - sides
-  - condiment
+  - condiments
   - pickled
   - onion
   - quick

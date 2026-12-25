@@ -5,10 +5,10 @@ servings: 10
 prep time: 15m
 cook time: 2h
 time: 2h30m
-course: dinner
+course: mains
 cuisine: cuban
 difficulty: easy
-protein: black beans
+protein: beans
 method: stovetop
 diet: vegan
 tags:
@@ -18,10 +18,11 @@ tags:
   - brown-rice
   - pickled-onions
   - vegan
-  - cheap
+  - budget
   - make-ahead
   - freezer-friendly
   - untried
+  - healthy
 source: https://www.zakruti.com/food/aragusea/video-505
 source_type: website
 source_author: Adam Ragusea

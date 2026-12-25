@@ -7,7 +7,7 @@ time: 20m
 course: snacks
 cuisine: american
 difficulty: easy
-protein: shrimp
+protein: fish
 method: no-cook
 tags:
   - snacks
@@ -15,6 +15,7 @@ tags:
   - ceviche
   - party
   - no-cook
+  - healthy
 source: https://photos.app.goo.gl/LDgi6V5nK4kiP1aS9
 source_type: photo
 source_author: unknown

@@ -5,19 +5,18 @@ servings: 6
 prep time: 10m
 cook time: 25m
 time: 35m
-course: dessert
+course: desserts
 cuisine: french
 difficulty: easy
 protein: vegetarian
 method: oven
 diet: vegetarian
 tags:
-  - dessert
+  - desserts
   - french
   - blueberry
   - oven
   - baked-custard
-  - under-40
   - quick
 source: https://www.youtube.com/watch?v=v44fZQ5fhWc
 source_type: youtube

@@ -19,6 +19,7 @@ tags:
   - butternut-squash
   - comfort-food
   - vegetarian
+  - healthy
 source: http://pinchofyum.com/healthy-mac-and-cheese
 source_type: website
 source_author: Pinch of Yum (Lindsay Ostrom)

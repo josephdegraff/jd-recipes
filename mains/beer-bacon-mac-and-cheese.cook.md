@@ -5,7 +5,7 @@ servings: 6
 prep time: 10m
 cook time: 15m
 time: 25m
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: pork

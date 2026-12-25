@@ -14,9 +14,9 @@ tags:
   - danish
   - bread
   - fermented
-  - seeds
   - whole-grain
   - make-ahead
+  - healthy
 source: https://www.daringgourmet.com/easy-danish-rye-bread-rugbrod/
 source_type: website
 source_author: Kimberly Killebrew

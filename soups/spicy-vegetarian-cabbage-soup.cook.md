@@ -20,6 +20,7 @@ tags:
   - spicy
   - freezer-friendly
   - untried
+  - healthy
 source: https://www.gimmesomeoven.com/spicy-vegetarian-cabbage-soup/
 source_type: website
 source_author: Ali Martin

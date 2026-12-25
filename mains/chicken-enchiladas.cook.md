@@ -16,7 +16,6 @@ tags:
   - chicken
   - enchiladas
   - baked
-  - lighter
 source: http://www.skinnytaste.com/chicken-enchiladas/
 source_type: website
 source_author: Gina Homolka / Skinnytaste

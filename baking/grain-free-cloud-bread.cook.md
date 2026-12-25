@@ -5,7 +5,7 @@ cook time: 30m
 course: baking
 cuisine: american
 difficulty: easy
-protein: egg
+protein: eggs
 method: baking
 diet: gluten-free
 tags:
@@ -14,7 +14,7 @@ tags:
   - gluten-free
   - low-carb
   - keto
-  - egg
+  - eggs
   - bread
 source: http://www.momables.com/grain-free-cloud-bread-recipe/
 source_type: website

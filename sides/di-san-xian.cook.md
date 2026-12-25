@@ -8,14 +8,14 @@ protein: vegetarian
 method: stovetop
 diet: vegan
 tags:
-  - side
+  - sides
   - chinese
   - vegetarian
   - vegan
   - stir-fry
   - eggplant
   - potato
-  - pepper
+  - peppers
 source: https://www.youtube.com/shorts/sMsO7--wUj0
 source_type: youtube
 image: di-san-xian.jpg

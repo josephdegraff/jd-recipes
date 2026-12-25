@@ -4,7 +4,7 @@ title: Greens Mac and Cheese
 servings: 8
 prep time: 30m
 time: 1h
-course: dinner
+course: mains
 cuisine: british
 difficulty: medium
 protein: vegetarian

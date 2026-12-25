@@ -5,7 +5,7 @@ servings: 4
 prep time: 5m
 cook time: 25m
 time: 30m
-course: dinner
+course: mains
 cuisine: french
 difficulty: easy
 protein: vegetarian

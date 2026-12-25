@@ -12,9 +12,10 @@ tags:
   - korean
   - spicy
   - tofu
-  - soup
+  - soups
   - quick
   - one-pot
+  - healthy
 source: https://www.youtube.com/shorts/eicRNsJfojE
 source_type: youtube
 image: sundubu-jjigae.jpg

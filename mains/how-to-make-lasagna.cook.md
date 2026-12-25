@@ -5,7 +5,7 @@ servings: 8
 prep time: 20m
 cook time: 4h50m
 time: 5h10m
-course: dinner
+course: mains
 cuisine: italian-american
 difficulty: hard
 protein: beef
@@ -21,7 +21,7 @@ tags:
   - bechamel
   - baked-pasta
   - oven
-  - all-day
+  - long-cook
   - make-ahead
   - untried
 source: https://www.youtube.com/watch?v=uCHKFwTYwjY

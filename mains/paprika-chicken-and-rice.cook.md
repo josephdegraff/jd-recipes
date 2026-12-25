@@ -18,6 +18,7 @@ tags:
   - spinach
   - under-30
   - quick
+  - healthy
 source: https://www.youtube.com/shorts/eOg5mS66gEU
 source_type: youtube
 source_author: Andy Cooks

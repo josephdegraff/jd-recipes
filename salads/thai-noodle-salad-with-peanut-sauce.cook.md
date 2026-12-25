@@ -21,6 +21,7 @@ tags:
   - meal-prep
   - potluck
   - untried
+  - healthy
 source: https://www.feastingathome.com/thai-noodle-salad-with-peanut-sauce/
 source_type: website
 source_author: Sylvia Fountaine

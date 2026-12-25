@@ -2,7 +2,7 @@
 recipe: true
 title: Super Easy High Protein Chickpea Dish
 time: 30m
-course: dinner
+course: mains
 difficulty: easy
 protein: chickpeas
 method: stovetop
@@ -16,6 +16,7 @@ tags:
   - cabbage
   - potato
   - tahini
+  - healthy
 source: https://www.youtube.com/watch?v=Qj6eQn5Cz98
 source_type: youtube
 source_author: Simple Legumes

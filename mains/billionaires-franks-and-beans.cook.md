@@ -3,7 +3,7 @@ recipe: true
 title: Billionaire's Franks and Beans
 servings: 4
 time: 50m
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: beef

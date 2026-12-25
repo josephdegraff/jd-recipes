@@ -2,7 +2,7 @@
 recipe: true
 title: Adjarian Khachapuri
 servings: 4
-course: dinner
+course: mains
 cuisine: georgian
 difficulty: medium
 protein: vegetarian
@@ -15,7 +15,7 @@ tags:
   - cheese
   - bread
   - vegetarian
-  - egg
+  - eggs
 source: http://heghineh.com/khachapuri-recipe/
 source_type: website
 source_author: Heghineh

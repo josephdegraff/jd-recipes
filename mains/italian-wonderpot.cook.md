@@ -5,7 +5,7 @@ servings: 6
 prep time: 10m
 cook time: 15m
 time: 25m
-course: dinner
+course: mains
 cuisine: italian
 difficulty: easy
 protein: vegetarian
@@ -20,6 +20,7 @@ tags:
   - pasta
   - under-30
   - quick
+  - healthy
 source: https://www.budgetbytes.com/italian-wonderpot/
 source_type: website
 source_author: Beth Moncel / Budget Bytes

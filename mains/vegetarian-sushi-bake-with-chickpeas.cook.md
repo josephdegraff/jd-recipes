@@ -17,7 +17,7 @@ tags:
   - vegetarian
   - chickpeas
   - sushi
-  - bake
+  - baked
   - party
 source: https://www.youtube.com/watch?v=96azQnTdA-M
 source_type: youtube

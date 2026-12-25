@@ -1,13 +1,13 @@
 ---
 recipe: true
 title: Homemade Snickers Bars
-course: dessert
+course: desserts
 cuisine: american
 difficulty: easy
 method: stovetop
 diet: vegetarian
 tags:
-  - dessert
+  - desserts
   - candy
   - chocolate
   - peanut

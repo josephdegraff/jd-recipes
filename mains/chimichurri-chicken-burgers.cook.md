@@ -5,7 +5,7 @@ servings: 4
 prep time: 20m
 cook time: 10m
 time: 1h30m
-course: dinner
+course: mains
 cuisine: argentinian
 difficulty: medium
 protein: chicken

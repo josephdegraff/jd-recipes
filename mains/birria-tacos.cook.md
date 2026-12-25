@@ -5,7 +5,7 @@ servings: 4
 prep time: 20m
 cook time: 1h40m
 time: 2h
-course: dinner
+course: mains
 cuisine: mexican
 difficulty: medium
 protein: beef

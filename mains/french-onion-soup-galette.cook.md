@@ -3,7 +3,7 @@ recipe: true
 title: French Onion Soup Galette
 servings: 8
 time: 1h30m
-course: dinner
+course: mains
 cuisine: french
 difficulty: medium
 protein: vegetarian

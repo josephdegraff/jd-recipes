@@ -8,13 +8,13 @@ protein: cheese
 method: pressure-cooker
 diet: vegetarian
 tags:
-  - soup
+  - soups
   - broccoli
   - cheddar
   - instant-pot
   - pressure-cooker
   - vegetarian
-  - comfort
+  - comfort-food
 source: https://www.simplyhappyfoodie.com/instant-pot-broccoli-cheddar-soup/#wprm-recipe-container-5054
 source_type: website
 source_author: Sandy / Simply Happy Foodie

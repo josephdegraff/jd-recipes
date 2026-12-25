@@ -12,7 +12,6 @@ tags:
   - white-bread
   - easy
   - budget
-  - beginner
 source: http://www.thesimpledollar.com/homemade-bread-cheap-delicious-healthy-and-easier-than-you-think/
 source_type: website
 source_author: The Simple Dollar

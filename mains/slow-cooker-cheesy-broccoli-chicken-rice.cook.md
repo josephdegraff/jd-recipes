@@ -5,7 +5,7 @@ servings: 8
 prep time: 10m
 cook time: 4h
 time: 4h10m
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: chicken

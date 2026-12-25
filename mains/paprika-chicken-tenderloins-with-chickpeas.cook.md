@@ -5,7 +5,7 @@ servings: 2
 prep time: 5m
 cook time: 15m
 time: 20m
-course: dinner
+course: mains
 cuisine: spanish
 difficulty: easy
 protein: chicken
@@ -20,6 +20,7 @@ tags:
   - under-30
   - quick
   - tried
+  - healthy
 image: paprika-chicken-tenderloins-with-chickpeas.jpg
 description: One-pan smoked paprika chicken tenderloins seared and simmered with chickpeas, onion, and garlic, finished with lemon.
 ---

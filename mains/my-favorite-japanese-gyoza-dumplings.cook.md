@@ -5,7 +5,7 @@ servings: 4
 prep time: 30m
 cook time: 15m
 time: 45m
-course: dinner
+course: mains
 cuisine: japanese
 difficulty: medium
 protein: pork

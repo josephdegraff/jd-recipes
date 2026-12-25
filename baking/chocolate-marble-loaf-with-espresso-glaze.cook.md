@@ -8,11 +8,9 @@ cuisine: american
 method: baking
 tags:
   - baking
-  - loaf
   - chocolate
   - marble
   - espresso
-  - glaze
   - cake
 source: http://www.astray.com/recipes/?show=Chocolate%20marble%20loaf%20with%20espresso%20glaze
 source_type: website

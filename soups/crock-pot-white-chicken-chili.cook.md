@@ -3,7 +3,7 @@ recipe: true
 title: Crock Pot White Chicken Chili
 cook time: 10h
 time: 10h5m
-course: dinner
+course: soups
 cuisine: american
 difficulty: easy
 protein: chicken
@@ -16,6 +16,7 @@ tags:
   - chili
   - beans
   - white-chili
+  - healthy
 source: https://www.google.com/amp/www.geniuskitchen.com/amp/recipe/crock-pot-white-chicken-chili-114789
 source_type: website
 image: crock-pot-white-chicken-chili.jpg

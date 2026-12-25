@@ -4,8 +4,8 @@ title: How to Smoke Salmon
 course: mains
 cuisine: american
 difficulty: medium
-protein: salmon
-method: smoking
+protein: fish
+method: smoker
 tags:
   - mains
   - american

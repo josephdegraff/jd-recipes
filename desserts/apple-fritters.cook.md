@@ -11,7 +11,7 @@ diet: vegetarian
 tags:
   - desserts
   - american
-  - frying
+  - fried
   - apple
   - fritters
   - fall

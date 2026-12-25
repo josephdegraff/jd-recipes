@@ -14,7 +14,7 @@ tags:
   - slow-cooker
   - beef
   - easy
-  - 5-ingredient
+  - five-ingredient
   - comfort-food
 source: https://www.justapinch.com/recipes/main-course/beef/slow-cooker-mississippi-roast.html
 source_type: website

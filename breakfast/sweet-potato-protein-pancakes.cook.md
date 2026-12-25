@@ -15,6 +15,7 @@ tags:
   - pancakes
   - high-protein
   - stovetop
+  - healthy
 source: http://www.muscleforlife.com/recipe-of-the-week-sweet-potato-protein-pancakes/
 source_type: website
 source_author: Michael Matthews

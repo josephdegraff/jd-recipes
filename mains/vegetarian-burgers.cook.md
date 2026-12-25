@@ -1,7 +1,7 @@
 ---
 recipe: true
 title: Vegetarian Burgers
-course: dinner
+course: mains
 cuisine: armenian
 difficulty: easy
 protein: vegetarian
@@ -14,6 +14,7 @@ tags:
   - zucchini
   - burgers
   - stovetop
+  - healthy
 source: http://heghineh.com/vegetarian-burgers/
 source_type: website
 source_author: Heghineh

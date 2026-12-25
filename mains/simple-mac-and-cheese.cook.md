@@ -5,7 +5,7 @@ servings: 6
 prep time: 10m
 cook time: 1h20m
 time: 2h
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: vegetarian

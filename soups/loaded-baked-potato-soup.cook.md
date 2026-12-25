@@ -3,7 +3,7 @@ recipe: true
 title: Loaded Baked Potato Soup (Crock Pot)
 cook time: 6h
 time: 6h
-course: dinner
+course: soups
 cuisine: american
 difficulty: easy
 protein: pork
@@ -12,7 +12,7 @@ tags:
   - dinner
   - american
   - slow-cooker
-  - soup
+  - soups
   - potato
   - bacon
   - cheese

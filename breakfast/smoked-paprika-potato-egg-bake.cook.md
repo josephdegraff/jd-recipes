@@ -15,9 +15,9 @@ tags:
   - breakfast
   - american
   - eggs
-  - potatoes
+  - potato
   - smoked-paprika
-  - one-dish
+  - one-pot
   - oven
 source: http://www.gooddinnermom.com/smoked-paprika-potato-egg-bake/
 source_type: website

@@ -11,7 +11,7 @@ tags:
   - spanish
   - tapas
   - cod
-  - prawns
+  - shrimp
   - piquillo-peppers
   - seafood
   - stovetop

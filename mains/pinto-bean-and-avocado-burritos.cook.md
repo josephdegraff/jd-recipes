@@ -5,7 +5,7 @@ servings: 4
 prep time: 15m
 cook time: 1h25m
 time: 1h40m
-course: dinner
+course: mains
 cuisine: mexican
 difficulty: medium
 protein: vegetarian
@@ -14,11 +14,12 @@ diet: vegetarian
 tags:
   - dinner
   - mexican
-  - burritos
+  - burrito
   - pinto-beans
   - avocado
   - vegetarian
   - untried
+  - healthy
 source: https://www.foodandspice.com/2013/07/mexican-style-burritos-with-pinto-beans.html
 source_type: website
 source_author: Lisa Turner

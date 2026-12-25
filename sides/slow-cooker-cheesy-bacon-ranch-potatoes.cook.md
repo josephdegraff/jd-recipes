@@ -3,7 +3,7 @@ recipe: true
 title: Slow Cooker Cheesy Bacon Ranch Potatoes
 cook time: 7h
 time: 7h
-course: dinner
+course: sides
 cuisine: american
 difficulty: easy
 protein: pork
@@ -12,11 +12,11 @@ tags:
   - dinner
   - american
   - slow-cooker
-  - potatoes
+  - potato
   - bacon
   - cheese
   - ranch
-  - side-dish
+  - sides
 source: http://damndelicious.net/2014/09/27/slow-cooker-cheesy-bacon-ranch-potatoes/?m
 source_type: website
 source_author: Chungah Rhee

@@ -12,7 +12,7 @@ tags:
   - dairy-free
   - blender
   - no-cook
-  - homemade
+  - healthy
 source: http://www.ohnuts.com/blog/how-to-make-almond-milk-recipe/
 source_type: website
 source_author: Oh Nuts Blog

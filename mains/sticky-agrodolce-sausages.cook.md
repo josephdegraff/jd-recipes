@@ -12,7 +12,7 @@ protein: pork
 method: grill
 tags:
   - mains
-  - sausages
+  - sausage
   - barbecue
   - chickpeas
   - pork

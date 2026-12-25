@@ -5,7 +5,7 @@ servings: 6
 prep time: 15m
 cook time: 2h30m
 time: 2h45m
-course: dinner
+course: mains
 cuisine: creole
 difficulty: easy
 protein: beans
@@ -18,7 +18,8 @@ tags:
   - beans
   - rice
   - stovetop
-  - batch-cook
+  - meal-prep
+  - healthy
 source: http://www.budgetbytes.com/2014/02/vegan-red-beans-rice/
 source_type: website
 source_author: Beth Moncel / Budget Bytes

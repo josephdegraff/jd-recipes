@@ -5,7 +5,7 @@ servings: 4
 prep time: 10m
 cook time: 20m
 time: 30m
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: beef
@@ -15,7 +15,7 @@ tags:
   - american
   - beef
   - stovetop
-  - sandwiches
+  - sandwich
   - roast-beef
   - under-30
 source: https://www.youtube.com/watch?v=oX4fDnqMZ6c

@@ -4,7 +4,7 @@ title: Pelmeni
 prep time: 2h
 cook time: 20m
 time: 2h20m
-course: dinner
+course: mains
 cuisine: russian
 difficulty: hard
 protein: pork

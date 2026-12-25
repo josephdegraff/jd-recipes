@@ -8,7 +8,7 @@ time: 55m
 course: baking
 cuisine: american
 difficulty: easy
-protein: egg
+protein: eggs
 method: baking
 diet: vegetarian
 tags:

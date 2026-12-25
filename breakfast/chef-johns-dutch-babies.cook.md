@@ -14,7 +14,6 @@ tags:
   - breakfast
   - brunch
   - dutch-baby
-  - german-pancake
   - eggs
   - cast-iron
   - oven

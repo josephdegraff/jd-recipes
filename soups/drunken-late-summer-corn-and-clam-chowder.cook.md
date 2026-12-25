@@ -8,7 +8,7 @@ time: 55m
 course: soups
 cuisine: american
 difficulty: medium
-protein: shellfish
+protein: fish
 method: stovetop
 tags:
   - soups

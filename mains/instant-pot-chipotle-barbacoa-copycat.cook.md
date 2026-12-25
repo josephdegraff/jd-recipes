@@ -2,7 +2,7 @@
 recipe: true
 title: Instant Pot Chipotle Barbacoa Copycat
 cook time: 50m
-course: dinner
+course: mains
 cuisine: mexican
 difficulty: easy
 protein: beef

@@ -19,7 +19,6 @@ tags:
   - bacon
   - cheddar
   - maple-syrup
-  - food-wishes
 source: https://www.youtube.com/watch?v=cMZnOz2OIcc
 source_type: youtube
 source_author: Food Wishes / Chef John

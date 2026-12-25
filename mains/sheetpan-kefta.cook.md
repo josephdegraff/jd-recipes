@@ -5,7 +5,7 @@ servings: 8
 prep time: 10m
 cook time: 25m
 time: 35m
-course: dinner
+course: mains
 cuisine: middle-eastern
 difficulty: easy
 protein: beef
@@ -13,7 +13,6 @@ method: oven
 tags:
   - dinner
   - middle-eastern
-  - kefta
   - kofta
   - kebab
   - beef

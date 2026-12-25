@@ -14,8 +14,7 @@ tags:
   - vegetarian
   - cabbage
   - oven
-  - creamy
-  - side-dish
+  - sides
 source: https://www.youtube.com/watch?v=88yPYvaIcKI
 source_type: youtube
 source_author: Live Eat Learn

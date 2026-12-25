@@ -1,7 +1,7 @@
 ---
 recipe: true
 title: Dirty Cabbage
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: beef

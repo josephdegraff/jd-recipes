@@ -1,7 +1,7 @@
 ---
 recipe: true
 title: Spinach and Artichoke Wonderpot
-course: dinner
+course: mains
 cuisine: american
 difficulty: easy
 protein: vegetarian

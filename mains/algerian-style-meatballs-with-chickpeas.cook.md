@@ -3,7 +3,7 @@ recipe: true
 title: Algerian-Style Meatballs With Chickpeas
 servings: 4
 time: 35m
-course: dinner
+course: mains
 cuisine: algerian
 difficulty: easy
 protein: turkey
@@ -17,6 +17,7 @@ tags:
   - chickpeas
   - one-pan
   - untried
+  - healthy
 source: https://www.washingtonpost.com/news/voraciously/wp/2019/09/17/wed-eat-these-garlicky-spiced-meatballs-and-chickpeas-on-anything/
 source_type: website
 source_author: Bonnie S. Benwick

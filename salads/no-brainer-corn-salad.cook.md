@@ -11,7 +11,7 @@ tags:
   - salads
   - american
   - corn
-  - grilled
+  - grill
   - vegetarian
   - summer
 source: https://www.bonappetit.com/recipe/no-brainer-corn-salad

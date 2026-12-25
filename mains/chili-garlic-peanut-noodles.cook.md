@@ -3,7 +3,7 @@ recipe: true
 title: Chili Garlic Peanut Noodles
 servings: 6
 time: 25m
-course: dinner
+course: mains
 cuisine: korean
 difficulty: easy
 protein: vegetarian

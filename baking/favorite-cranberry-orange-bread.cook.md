@@ -19,7 +19,7 @@ tags:
   - vegan
   - holiday
   - breakfast
-  - snack
+  - snacks
   - untried
 source: https://simple-veganista.com/favorite-cranberry-orange-bread/
 source_type: website

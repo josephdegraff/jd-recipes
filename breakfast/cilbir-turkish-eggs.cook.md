@@ -5,7 +5,7 @@ time: 10m
 course: breakfast
 cuisine: turkish
 difficulty: easy
-protein: egg
+protein: eggs
 method: stovetop
 diet: vegetarian
 tags:

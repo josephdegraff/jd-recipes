@@ -15,6 +15,7 @@ tags:
   - burrito-bowl
   - cilantro-lime-rice
   - copycat
+  - healthy
 source: http://gimmedelicious.com/2014/02/09/chipotles-chicken-burrito-bowl-with-cilantro-lime-rice/
 source_type: website
 source_author: Gimme Delicious

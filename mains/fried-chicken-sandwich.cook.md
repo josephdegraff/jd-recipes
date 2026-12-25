@@ -5,7 +5,7 @@ servings: 4
 prep time: 30m
 cook time: 20m
 time: 3h20m
-course: lunch
+course: mains
 cuisine: american
 difficulty: medium
 protein: chicken
@@ -16,7 +16,7 @@ tags:
   - chicken
   - stovetop
   - fried
-  - sandwiches
+  - sandwich
   - spicy
 source: https://www.youtube.com/watch?v=bWsAGMYXEYg
 source_type: youtube

@@ -7,7 +7,7 @@ difficulty: hard
 protein: beef
 method: stovetop
 tags:
-  - soup
+  - soups
   - french
   - onion
   - gruyere

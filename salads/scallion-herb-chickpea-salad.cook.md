@@ -21,6 +21,7 @@ tags:
   - quick
   - under-30
   - meal-prep
+  - healthy
 source: https://www.youtube.com/watch?v=lRpae6fDONA
 source_type: youtube
 source_author: Budget Bytes / Beth Moncel

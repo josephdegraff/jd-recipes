@@ -1,13 +1,13 @@
 ---
 recipe: true
 title: Apple Fries with Vanilla Whipped Cream
-course: snack
+course: snacks
 cuisine: american
 difficulty: easy
 method: stovetop
 diet: vegan
 tags:
-  - snack
+  - snacks
   - apple-fries
   - vegan
   - dairy-free

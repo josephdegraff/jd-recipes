@@ -9,14 +9,14 @@ course: mains
 cuisine: american
 difficulty: medium
 protein: pork
-method: grilling
+method: grill
 tags:
   - mains
   - american
   - pork
   - ribs
   - baby-back-ribs
-  - grilling
+  - grill
   - smoker
   - brine
   - make-ahead

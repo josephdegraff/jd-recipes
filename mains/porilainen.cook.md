@@ -4,7 +4,7 @@ title: Porilainen
 servings: 1
 cook time: 15m
 time: 15m
-course: dinner
+course: mains
 cuisine: finnish
 difficulty: easy
 method: stovetop

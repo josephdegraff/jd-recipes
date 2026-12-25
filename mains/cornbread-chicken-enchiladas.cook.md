@@ -5,7 +5,7 @@ servings: 6
 prep time: 30m
 cook time: 1h40m
 time: 2h10m
-course: dinner
+course: mains
 cuisine: mexican
 difficulty: medium
 protein: chicken

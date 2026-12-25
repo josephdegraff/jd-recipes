@@ -19,6 +19,7 @@ tags:
   - quick
   - dip
   - chickpeas
+  - healthy
 source: http://allrecipes.com/recipe/232962/super-easy-hummus/
 source_type: website
 source_author: Chelsey

@@ -5,7 +5,7 @@ servings: 6
 prep time: 20m
 cook time: 3h30m
 time: 3h50m
-course: dinner
+course: mains
 cuisine: middle-eastern
 difficulty: easy
 protein: vegetarian
@@ -18,6 +18,7 @@ tags:
   - slow-cooker
   - falafel
   - chickpeas
+  - healthy
 source: http://crockpot365.blogspot.com/2008/05/crockpot-falafel-recipe.html?m=1
 source_type: website
 source_author: Stephanie O'Dea

@@ -4,7 +4,7 @@ title: Cheese, Onion and Potato Pie
 prep time: 1h
 cook time: 35m
 time: 1h35m
-course: dinner
+course: mains
 cuisine: british
 difficulty: easy
 protein: vegetarian
