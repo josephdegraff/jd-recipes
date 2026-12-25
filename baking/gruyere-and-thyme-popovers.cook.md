@@ -21,7 +21,8 @@ tags:
   - gruyere
   - thyme
 source_type: cookbook
-description: Light, airy popovers topped with Gruyère and thyme. Makes 6 large popovers in a popover pan or 10 small ones in a muffin pan. From a cookbook photo (Brunch Bakes chapter).
+source_author: Sally McKenney (Sally's Baking 101)
+description: Light, airy popovers topped with Gruyère and thyme. Makes 6 large popovers in a popover pan or 10 small ones in a muffin pan.
 ---
 
 > Use a blender for a smooth, frothy batter, and preheat the pan so it is extra hot when the batter goes in. Do not open the oven door while they bake. For plain popovers with a little sweetness, add 2 tablespoons of sugar with the flour.
