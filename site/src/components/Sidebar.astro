@@ -16,11 +16,11 @@ const tags = tagValues(recipes);
 ---
 <aside class="sidebar" aria-label="filter and recipes">
   <details class="side-details" id="side-details" open>
-    <summary>
-      <span>filter ▾</span>
-      <span id="count-m">{recipes.length} {recipes.length === 1 ? 'recipe' : 'recipes'}</span>
+    <summary id="side-summary" aria-expanded="true" aria-controls="side-body">
+      <span>filter</span>
+      <span id="count-m">view {recipes.length} {recipes.length === 1 ? 'recipe' : 'recipes'} ▾</span>
     </summary>
-    <div class="side-body">
+    <div class="side-body" id="side-body">
       <section class="panel filter" id="filter-panel" aria-label="filter">
         <span class="corner">filter</span>
         <input type="search" id="q" placeholder="search title, ingredient, tag…" aria-label="search recipes" autocomplete="off" />
@@ -138,9 +138,25 @@ const tags = tagValues(recipes);
     s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] || c));
 
   const details = document.getElementById('side-details') as HTMLDetailsElement | null;
+  const summary = document.getElementById('side-summary');
+  const isMobile = () => !window.matchMedia('(min-width: 860px)').matches;
   // Markup ships open so the rail is visible without JS on desktop;
   // collapse it on mobile where it would bury the reader.
-  if (details && !window.matchMedia('(min-width: 860px)').matches) details.open = false;
+  if (details && isMobile()) details.open = false;
+  // The collapsed bar is the only way into the list on mobile, so its
+  // label is an explicit action ("view 15 recipes ▾"), not just a count.
+  let shownCount = 0;
+  function updateSummary() {
+    if (!details || !summary) return;
+    summary.setAttribute('aria-expanded', String(details.open));
+    const el = document.getElementById('count-m');
+    if (!el) return;
+    const noun = shownCount === 1 ? 'recipe' : 'recipes';
+    el.textContent = details.open
+      ? `${shownCount} ${noun} ▴`
+      : `view ${shownCount} ${noun} ▾`;
+  }
+  details?.addEventListener('toggle', updateSummary);
 
   const q = document.getElementById('q') as HTMLInputElement;
   const selects = {
@@ -153,7 +169,6 @@ const tags = tagValues(recipes);
   const courseBtns = [...document.querySelectorAll<HTMLButtonElement>('#course-chips .chip')];
   const empty = document.getElementById('posts-empty')!;
   const edgeLbl = document.getElementById('c1-lbl');
-  const countM = document.getElementById('count-m');
   const filterCount = document.getElementById('filter-count');
   const advOpenBtn = document.getElementById('adv-open') as HTMLButtonElement;
   const selectedRow = document.getElementById('selected-tags')!;
@@ -243,7 +258,8 @@ const tags = tagValues(recipes);
     document.getElementById('post-list')?.classList.toggle('filtered', shown !== items.length);
     const label = `${shown} ${shown === 1 ? 'recipe' : 'recipes'}`;
     if (edgeLbl) edgeLbl.textContent = shown === items.length ? `all · ${shown}` : label;
-    if (countM) countM.textContent = label;
+    shownCount = shown;
+    updateSummary();
     if (filterCount) filterCount.textContent = shown === items.length ? '' : `${shown} / ${items.length}`;
     renderSelected();
     syncUrl();
@@ -438,8 +454,38 @@ const tags = tagValues(recipes);
     const gt = pt.split(',').map((x) => x.trim()).filter((t) => knownTags.has(t));
     if (gt.length) adv = { gate: 'AND', tags: gt };
   }
+  shownCount = items.length;
   if (params.toString()) apply();
-  else renderSelected();
+  else { renderSelected(); updateSummary(); }
+
+  // Mobile: landing on the homepage with a course filter (e.g. from a
+  // course box tap or a shared link) opens the list and scrolls to it,
+  // instead of leaving the intro above a collapsed bar.
+  function openListOnMobile() {
+    if (!details || !isMobile()) return;
+    details.open = true;
+    updateSummary();
+    requestAnimationFrame(() => {
+      document.getElementById('posts-panel')?.scrollIntoView({ block: 'start' });
+    });
+  }
+  if (pc && location.pathname === '/') openListOnMobile();
+
+  // Course boxes in the homepage reader are plain /?course= links.
+  // On mobile, apply in place and reveal the results; desktop keeps
+  // the normal navigation.
+  document.querySelectorAll<HTMLAnchorElement>('.course-box').forEach((box) => {
+    box.addEventListener('click', (e) => {
+      if (!isMobile()) return;
+      const c = new URL(box.href).searchParams.get('course');
+      if (!c || !courseBtns.some((b) => b.dataset.course === c)) return;
+      e.preventDefault();
+      activeCourse = c;
+      courseBtns.forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.course === c)));
+      apply();
+      openListOnMobile();
+    });
+  });
   // Keep the open recipe visible in the rail without scrolling the page.
   const activeCard = document.querySelector<HTMLElement>('.post-item:not([hidden]) .post-box[aria-current="page"]');
   const scroller = document.getElementById('posts-scroll');
@@ -509,6 +555,7 @@ const tags = tagValues(recipes);
       font: var(--fs-ui) var(--font-mono);
     }
     .side-details > summary::-webkit-details-marker { display: none; }
+    .side-details > summary #count-m { color: var(--c-purple); text-decoration: underline dotted; text-underline-offset: 3px; }
     .side-body { padding-top: var(--sp-4); }
     .posts-scroll { overflow: visible; max-height: 60vh; overflow-y: auto; }
   }
